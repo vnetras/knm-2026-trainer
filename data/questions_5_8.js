@@ -343,8 +343,8 @@ window.KNM_QUESTIONS_5_8 = [
     id: "t6_02", theme: 6, visual: "instanties_digid", isNew2025: true,
     contextNl: "Olga ontvangt een sms-bericht: 'Belastingdienst: u heeft een openstaande schuld van € 184. Betaal binnen 24 uur via bit.ly/betaal-nu-belasting anders volgt beslaglegging.'",
     contextRu: "Ольга получает SMS: «Налоговая: у вас долг €184. Оплатите за 24 часа по ссылке bit.ly/betaal-nu-belasting, иначе арест имущества».",
-    questionNl: "Hoe herkent Olga wat dit is en wat moet zij doen?",
-    questionRu: "Как Ольга должна распознать это сообщение и что сделать?",
+    questionNl: "Wat moet Olga in deze situatie doen?",
+    questionRu: "Что должна сделать Ольга в этой ситуации?",
     options: [
       { nl: "Direct op de link klikken en betalen om een boete te vermijden.", ru: "Сразу перейти по ссылке и заплатить, чтобы избежать штрафа." },
       { nl: "Niet op de link klikken en zelf inloggen op de officiële website.", ru: "Не нажимать на ссылку и самостоятельно зайти на официальный сайт." },
@@ -652,7 +652,7 @@ window.KNM_QUESTIONS_5_8 = [
     questionNl: "Welke regel gaat in Nederland altijd voor?",
     questionRu: "Какое правило в Нидерландах всегда имеет приоритет?",
     options: [
-      { nl: "De Nederlandse wet staat ALTIJD boven religieuze of culturele regels.", ru: "Нидерландский закон ВСЕГДА стоит выше религиозных или культурных правил." },
+      { nl: "De Nederlandse wet staat altijd boven religieuze of culturele regels.", ru: "Нидерландский закон всегда стоит выше религиозных или культурных правил." },
       { nl: "Religieuze regels gaan boven de Nederlandse wet binnen de eigen gemeenschap.", ru: "Внутри общины религиозные правила выше закона." },
       { nl: "Iedereen mag zelf kiezen welke wet hij volgt.", ru: "Каждый сам выбирает, какому закону следовать." }
     ],
@@ -913,7 +913,7 @@ window.KNM_QUESTIONS_5_8 = [
       { nl: "Dat gelovige mensen geen eigen politieke partij mogen oprichten.", ru: "Что верующим запрещено создавать свои политические партии." }
     ],
     correct: 1,
-    explainNl: "De staat is neutraal en behandelt alle geloven en niet-gelovigen gelijk. Wel mogen er politieke partijen bestaan met een religieuze inspiratie (zoals CDA, ChristenUnie, SGP, DENK), zolang zij de democratische rechtsstaat respecteren.",
+    explainNl: "De staat is neutraal en behandelt alle geloven en niet-gelovigen gelijk. Wel mogen er politieke partijen bestaan met een religieuze inspiratie (zoals CDA, ChristenUnie en SGP), zolang zij de democratische rechtsstaat respecteren.",
     explainRu: "Отделение церкви от государства = нейтралитет власти, отсутствие гос. религии, равная защита верующих и неверующих. При этом политические партии с религиозной основой разрешены в рамках Конституции.",
     vocab: [{ nl: "scheiding van kerk en staat", ru: "отделение церкви от государства" }, { nl: "neutraal", ru: "нейтральный" }]
   },
