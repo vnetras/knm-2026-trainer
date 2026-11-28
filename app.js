@@ -960,7 +960,7 @@
       const flagged = Object.keys(s.flagged).length;
       return `
         <div class="modal-backdrop" data-action="close-modal">
-          <div class="modal-card" onclick="event.stopPropagation()">
+          <div class="modal-card">
             <div class="modal-head">
               <h3>Vragenoverzicht (${answered}/${s.questions.length} beantwoord)</h3>
               <button class="btn btn-ghost btn-sm" data-action="close-modal">✕</button>
@@ -995,7 +995,7 @@
       const flagged = Object.keys(s.flagged).length;
       return `
         <div class="modal-backdrop" data-action="close-modal">
-          <div class="modal-card" style="max-width:500px;" onclick="event.stopPropagation()">
+          <div class="modal-card" style="max-width:500px;">
             <div class="modal-head">
               <h3>Examen definitief afronden?</h3>
               <button class="btn btn-ghost btn-sm" data-action="close-modal">✕</button>
@@ -1017,7 +1017,7 @@
       const code = btoa(unescape(encodeURIComponent(JSON.stringify(userState))));
       return `
         <div class="modal-backdrop" data-action="close-modal">
-          <div class="modal-card" style="max-width:580px;" onclick="event.stopPropagation()">
+          <div class="modal-card" style="max-width:580px;">
             <div class="modal-head">
               <h3>Перенос прогресса между компьютерами</h3>
               <button class="btn btn-ghost btn-sm" data-action="close-modal">✕</button>
@@ -1120,6 +1120,7 @@
         render();
         break;
       case "close-modal":
+        if (btn.classList.contains("modal-backdrop") && e.target !== btn) break;
         ui.modal = null;
         render();
         break;
@@ -1311,8 +1312,13 @@
     }
   });
 
-  // Keyboard shortcuts during Facet exam/study
+  // Keyboard shortcuts during Facet exam/study & Escape to close modals
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && ui.modal) {
+      ui.modal = null;
+      render();
+      return;
+    }
     if (ui.view !== "facet" || !ui.session || ui.modal) return;
     if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
     const k = e.key.toLowerCase();
