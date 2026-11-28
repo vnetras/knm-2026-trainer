@@ -21,6 +21,7 @@
           examHistory: parsed.examHistory || [],// [{ date, title, score, total, passed, durationSec }]
           knownVocab: parsed.knownVocab || [],  // [wordNl]
           showRu: parsed.showRu !== undefined ? parsed.showRu : true,
+          instantCheck: parsed.instantCheck !== undefined ? parsed.instantCheck : true,
           fontScale: parsed.fontScale || 1,
           autoRead: !!parsed.autoRead,
         };
@@ -32,6 +33,7 @@
       examHistory: [],
       knownVocab: [],
       showRu: true,
+      instantCheck: true,
       fontScale: 1,
       autoRead: false,
     };
@@ -185,12 +187,13 @@
       questions: preparedQuestions,
       index: 0,
       answers: {},  // { [qId]: optionIndex }
-      checked: {},  // study mode: { [qId]: true }
+      checked: {},  // { [qId]: true }
       flagged: {},  // { [qId]: true }
       startedAt: Date.now(),
       remainingSec: (durationMin || 45) * 60,
       totalSec: (durationMin || 45) * 60,
-      studyShowRu: mode === "study" ? userState.showRu : false,
+      instantCheck: mode === "study" ? true : userState.instantCheck,
+      studyShowRu: userState.showRu,
     };
     ui.modal = null;
     ui.view = "facet";
@@ -244,10 +247,10 @@
     const s = ui.session;
     if (!s) return;
     const q = s.questions[s.index];
-    if (s.mode === "study" && s.checked[q.id]) return; // already checked in study mode
+    if (s.checked[q.id]) return; // already checked
 
     s.answers[q.id] = optIdx;
-    if (s.mode === "study") {
+    if (s.instantCheck) {
       s.checked[q.id] = true;
       recordAnswerStat(q, optIdx);
     }
@@ -258,7 +261,7 @@
     const s = ui.session;
     if (!s) return;
     const q = s.questions[s.index];
-    if (s.mode === "study" && s.checked[q.id]) return;
+    if (s.checked[q.id]) return;
     delete s.answers[q.id];
     render();
   }
@@ -308,10 +311,12 @@
         new2025Total += 1;
         if (ok) new2025Correct += 1;
       }
-      if (s.mode === "exam" && chosen !== undefined) {
-        recordAnswerStat(q, chosen);
-      } else if (s.mode === "exam" && chosen === undefined) {
-        if (!userState.mistakes.includes(q.id)) userState.mistakes.push(q.id);
+      if (!s.checked[q.id]) {
+        if (chosen !== undefined) {
+          recordAnswerStat(q, chosen);
+        } else if (s.mode === "exam") {
+          if (!userState.mistakes.includes(q.id)) userState.mistakes.push(q.id);
+        }
       }
     });
 
@@ -378,7 +383,10 @@
             <button class="nav-tab ${ui.view === "cheatsheet" ? "active" : ""}" data-action="nav" data-view="cheatsheet">Шпаргалка 2026</button>
           </nav>
           <div class="header-tools">
-            <button class="lang-pill" data-action="toggle-ru" title="Показать/скрыть перевод в режиме обучения">
+            <button class="lang-pill" data-action="toggle-instant" title="Переключить: проверять каждый ответ сразу или только в конце экзамена">
+              Проверка: ${userState.instantCheck ? "сразу ✓" : "в конце"}
+            </button>
+            <button class="lang-pill" data-action="toggle-ru" title="Показать/скрыть перевод вопроса и вариантов">
               RU перевод: ${userState.showRu ? "ВКЛ" : "ВЫКЛ"}
             </button>
             <button class="lang-pill" data-action="open-sync" title="Перенести прогресс на другой компьютер">
@@ -500,7 +508,7 @@
 
         <div class="section-head">
           <h2>Официальные пробные экзамены (Режим DUO Facet)</h2>
-          <span class="sub">Строгий режим: только нидерландский, таймер 45 минут, порог сдачи 27/45 (60%)</span>
+          <span class="sub">45 вопросов • 45 минут • Порог 27/45 (60%) • Проверка ответа: <b>${userState.instantCheck ? "сразу после каждого вопроса" : "в конце экзамена"}</b></span>
         </div>
         <div class="cards-grid">
           <div class="card exam-variant-card">
@@ -572,12 +580,12 @@
     const q = s.questions[s.index];
     const th = getTheme(q.theme);
     const chosen = s.answers[q.id];
-    const isChecked = s.mode === "study" && !!s.checked[q.id];
+    const isChecked = !!s.checked[q.id];
     const isFlagged = !!s.flagged[q.id];
     const answeredCount = Object.keys(s.answers).length;
     const progressPct = Math.round(((s.index + 1) / s.questions.length) * 100);
     const letters = ["A", "B", "C"];
-    const showRuNow = s.mode === "study" && s.studyShowRu;
+    const showRuNow = s.studyShowRu;
     const audioSt = window.KNMAudio.getStatus();
     const rate = window.KNMAudio.getRate();
 
@@ -637,9 +645,10 @@
             <button class="facet-btn" data-action="font-minus" title="Уменьшить шрифт">A-</button>
             <button class="facet-btn" data-action="font-plus" title="Увеличить шрифт">A+</button>
             <button class="facet-btn ${userState.autoRead ? "active" : ""}" data-action="toggle-autoread" title="Автоматически зачитывать каждый вопрос">🔊 Авто</button>
-            ${s.mode === "study"
-              ? `<button class="facet-btn ${s.studyShowRu ? "active" : ""}" data-action="toggle-study-ru">RU перевод: ${s.studyShowRu ? "ВКЛ" : "ВЫКЛ"}</button>`
+            ${s.mode === "exam"
+              ? `<button class="facet-btn ${s.instantCheck ? "active" : ""}" data-action="toggle-session-instant" title="Проверять ответ сразу после выбора или в конце">Проверка: ${s.instantCheck ? "сразу" : "в конце"}</button>`
               : ""}
+            <button class="facet-btn ${s.studyShowRu ? "active" : ""}" data-action="toggle-study-ru">RU: ${s.studyShowRu ? "ВКЛ" : "ВЫКЛ"}</button>
             <button class="facet-btn" data-action="open-overview">☰ Overzicht (${answeredCount}/${s.questions.length})</button>
           </div>
         </div>
@@ -972,9 +981,15 @@
             </div>
             <div class="q-grid">
               ${s.questions.map((q, i) => {
+                const ans = s.answers[q.id];
+                let ansCls = "";
+                if (ans !== undefined) {
+                  if (s.checked[q.id]) ansCls = ans === q.correct ? "answered-ok" : "answered-err";
+                  else ansCls = "answered";
+                }
                 const cls = [
                   "q-dot",
-                  s.answers[q.id] !== undefined ? "answered" : "",
+                  ansCls,
                   i === s.index ? "current" : "",
                   s.flagged[q.id] ? "flagged" : "",
                 ].join(" ");
@@ -1114,6 +1129,19 @@
         userState.showRu = !userState.showRu;
         saveState();
         render();
+        break;
+      case "toggle-instant":
+        userState.instantCheck = !userState.instantCheck;
+        saveState();
+        render();
+        break;
+      case "toggle-session-instant":
+        if (ui.session) {
+          ui.session.instantCheck = !ui.session.instantCheck;
+          userState.instantCheck = ui.session.instantCheck;
+          saveState();
+          render();
+        }
         break;
       case "open-sync":
         ui.modal = "sync";

@@ -917,6 +917,16 @@ button, input, select, textarea {
   border-color: var(--duo-blue);
   color: #fff;
 }
+.q-dot.answered-ok {
+  background: var(--duo-green-border);
+  border-color: var(--duo-green-border);
+  color: #fff;
+}
+.q-dot.answered-err {
+  background: var(--duo-red);
+  border-color: var(--duo-red);
+  color: #fff;
+}
 .q-dot.current {
   outline: 3px solid var(--duo-orange);
   outline-offset: 1px;
