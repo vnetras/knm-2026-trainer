@@ -574,7 +574,7 @@
             </div>
             <div style="font-weight:700; font-size:1.02rem; color:var(--duo-navy);">Официальные пробники DUO</div>
             <div style="font-size:0.86rem; color:var(--text-muted); flex:1;">Открытые оригинальные экзамены DUO KNM (Oefenexamen 1 и 2) на государственном портале Нидерландов.</div>
-            <a class="btn btn-outline btn-sm" href="https://www.inburgeren.nl/oefenen" target="_blank" rel="noopener noreferrer" style="text-align:center;">Открыть inburgeren.nl ↗</a>
+            <a class="btn btn-outline btn-sm" href="https://www.inburgeren.nl/examen-doen/oefenen.jsp" target="_blank" rel="noopener noreferrer" style="text-align:center;">Открыть inburgeren.nl ↗</a>
           </div>
         </div>
 
