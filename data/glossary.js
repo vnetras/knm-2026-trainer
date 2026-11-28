@@ -1,4 +1,4 @@
-// 120+ Essential KNM 2026 Glossary Terms (NL <-> RU) across all 8 official themes
+// 116 Essential KNM 2026 Glossary Terms (NL <-> RU) across all 8 official themes
 window.KNM_GLOSSARY = [
   // Thema 1: Werk en inkomen
   { theme: 1, nl: "het arbeidscontract", ru: "трудовой договор", exNl: "Lees uw arbeidscontract goed voordat u tekent.", exRu: "Внимательно прочитайте трудовой договор перед подписанием." },
@@ -23,7 +23,7 @@ window.KNM_GLOSSARY = [
   { theme: 2, nl: "het zelfbeschikkingsrecht", ru: "право на самоопределение (решать за себя)", exNl: "Iedereen heeft zelfbeschikkingsrecht over zijn eigen leven en lichaam.", exRu: "Каждый имеет право самостоятельно распоряжаться своей жизнью и телом." },
   { theme: 2, nl: "de directheid", ru: "прямолинейность в общении", exNl: "Nederlanders zeggen vaak direct wat ze denken.", exRu: "Нидерландцы часто говорят прямо то, что думают." },
   { theme: 2, nl: "de afspraak", ru: "запись, предварительная договорённость", exNl: "Voor de huisarts en gemeente maakt u eerst een afspraak.", exRu: "К семейному врачу и в муниципалитет сначала записываются." },
-  { theme: 2, nl: "het huwelijksdwang", ru: "принудительный брак (запрещён законом)", exNl: "Huwelijksdwang is strafbaar in Nederland.", exRu: "Принуждение к браку уголовно наказуемо в Нидерландах." },
+  { theme: 2, nl: "de huwelijksdwang", ru: "принудительный брак (запрещён законом)", exNl: "Huwelijksdwang is strafbaar in Nederland.", exRu: "Принуждение к браку уголовно наказуемо в Нидерландах." },
   { theme: 2, nl: "huiselijk geweld", ru: "домашнее насилие", exNl: "Bij huiselijk geweld kunt u Veilig Thuis bellen.", exRu: "При домашнем насилии можно позвонить в Veilig Thuis." },
   { theme: 2, nl: "de vrijwilliger", ru: "волонтёр (доброволец)", exNl: "Veel mensen werken als vrijwilliger bij een sportclub of school.", exRu: "Многие работают волонтёрами в спортклубе или школе." },
   { theme: 2, nl: "de discriminatie", ru: "дискриминация (запрещена ст. 1 Конституции)", exNl: "Discriminatie op basis van geloof, ras of geaardheid is verboden.", exRu: "Дискриминация по вере, расе или ориентации запрещена." },
@@ -35,7 +35,7 @@ window.KNM_GLOSSARY = [
   // Thema 3: Wonen
   { theme: 3, nl: "de woningcorporatie", ru: "жилищная корпорация (социальное жильё)", exNl: "U schrijft zich in bij een woningcorporatie voor een sociale huurwoning.", exRu: "Вы регистрируетесь в жилищной корпорации ради социального жилья." },
   { theme: 3, nl: "de sociale huurwoning", ru: "социальное арендное жильё", exNl: "Voor een sociale huurwoning mag uw inkomen niet te hoog zijn.", exRu: "Для социального жилья ваш доход не должен быть слишком высоким." },
-  { theme: 3, nl: "de vrije sector", ru: "частный рынок аренды (дороже)", exNl: "In de vrije sector krijgt u meestal geen huurtoeslag.", exRu: "В частном секторе обычно не дают жилищную субсидию." },
+  { theme: 3, nl: "de vrije sector", ru: "частный рынок аренды (дороже)", exNl: "In de vrije sector is de huur hoger en betaalt u de huur boven de rekenhuur altijd zelf.", exRu: "В частном секторе аренда выше, и часть сверх расчётного лимита (rekenhuur) всегда оплачивается самостоятельно." },
   { theme: 3, nl: "de huurtoeslag", ru: "субсидия на оплату аренды жилья", exNl: "Huurtoeslag vraagt u aan bij de Belastingdienst.", exRu: "Субсидию на аренду оформляют в налоговой (Belastingdienst)." },
   { theme: 3, nl: "de Huurcommissie", ru: "комиссия по арендным спорам", exNl: "Bij een conflict over huurprijs of onderhoud schakelt u de Huurcommissie in.", exRu: "При споре о цене аренды или ремонте обращаются в Huurcommissie." },
   { theme: 3, nl: "de borg", ru: "залог при аренде жилья", exNl: "Als u het huis netjes achterlaat, krijgt u de borg terug.", exRu: "Если вы сдадите жильё в порядке, вам вернут залог." },
@@ -45,7 +45,7 @@ window.KNM_GLOSSARY = [
   { theme: 3, nl: "afval scheiden", ru: "сортировать мусор", exNl: "In Nederland scheiden we papier, glas, GFT en PMD.", exRu: "В Нидерландах сортируют бумагу, стекло, органику и пластик." },
   { theme: 3, nl: "het grofvuil", ru: "крупногабаритный мусор (мебель, техника)", exNl: "Een oude bank brengt u naar de milieustraat of laat u ophalen als grofvuil.", exRu: "Старый диван везут на milieustraat или заказывают вывоз grofvuil." },
   { theme: 3, nl: "de inboedelverzekering", ru: "страховка имущества внутри квартиры", exNl: "De inboedelverzekering vergoedt schade aan uw meubels bij brand of diefstal.", exRu: "Эта страховка покрывает ущерб вашей мебели при пожаре или краже." },
-  { theme: 3, nl: "de aansprakelijkheidsverzekering (WA)", ru: "страховка гражданской ответственности", exNl: "Als uw kind een raam van de buren breekt, betaalt de WA-verzekering.", exRu: "Если ваш ребёнок разобьёт окно соседей, платит WA-страховка." },
+  { theme: 3, nl: "de aansprakelijkheidsverzekering (AVP / WA)", ru: "страховка гражданской ответственности", exNl: "Als uw kind een raam van de buren breekt, betaalt de aansprakelijkheidsverzekering (AVP).", exRu: "Если ваш ребёнок разобьёт окно соседей, ущерб покроет страховка ответственности (AVP)." },
   { theme: 3, nl: "de rookmelder", ru: "датчик дыма (обязателен на каждом этаже)", exNl: "Op elke woonverdieping in huis is een rookmelder verplicht.", exRu: "На каждом жилом этаже дома обязателен датчик дыма." },
   { theme: 3, nl: "de hypotheek", ru: "ипотечный кредит", exNl: "Voor het kopen van een huis sluiten de meeste mensen een hypotheek af.", exRu: "Для покупки дома большинство людей берёт ипотеку." },
 
