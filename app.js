@@ -383,11 +383,13 @@
             <button class="nav-tab ${ui.view === "cheatsheet" ? "active" : ""}" data-action="nav" data-view="cheatsheet">Шпаргалка 2026</button>
           </nav>
           <div class="header-tools">
-            <button class="lang-pill" data-action="toggle-instant" title="Переключить: проверять каждый ответ сразу или только в конце экзамена">
-              Проверка: ${userState.instantCheck ? "сразу ✓" : "в конце"}
+            <button class="lang-pill" data-action="toggle-instant" role="switch" aria-checked="${userState.instantCheck}" title="Нажмите, чтобы переключить: проверять ответ сразу или только в конце экзамена">
+              <span>Проверка: ${userState.instantCheck ? "сразу" : "в конце"}</span>
+              <span class="toggle-switch ${userState.instantCheck ? "is-on" : ""}" aria-hidden="true"></span>
             </button>
-            <button class="lang-pill" data-action="toggle-ru" title="Показать/скрыть перевод вопроса и вариантов">
-              RU перевод: ${userState.showRu ? "ВКЛ" : "ВЫКЛ"}
+            <button class="lang-pill" data-action="toggle-ru" role="switch" aria-checked="${userState.showRu}" title="Нажмите, чтобы показать или скрыть русский перевод">
+              <span>RU перевод</span>
+              <span class="toggle-switch ${userState.showRu ? "is-on" : ""}" aria-hidden="true"></span>
             </button>
             <button class="lang-pill" data-action="open-sync" title="Перенести прогресс на другой компьютер">
               ⇄ Перенос
@@ -413,7 +415,7 @@
       const pct = qs.length ? Math.round((done / qs.length) * 100) : 0;
       const barCls = pct >= 70 ? "good" : pct >= 35 ? "warn" : "";
       return `
-        <div class="card theme-card" data-action="start-theme" data-theme="${th.id}">
+        <div class="card theme-card" data-action="start-theme" data-theme="${th.id}" role="button" tabindex="0">
           <div class="theme-card-top">
             <div class="theme-num">${th.icon}</div>
             <div>
@@ -427,6 +429,10 @@
             <span>Освоено: <b>${done}/${qs.length}</b> (${pct}%)</span>
           </div>
           <div class="progress-track"><div class="progress-fill ${barCls}" style="width:${pct}%"></div></div>
+          <div class="theme-card-cta">
+            <span>Тренировать тему</span>
+            <span class="cta-arrow" aria-hidden="true">→</span>
+          </div>
         </div>
       `;
     }).join("");
@@ -568,7 +574,7 @@
             </div>
             <div style="font-weight:700; font-size:1.02rem; color:var(--duo-navy);">Официальные пробники DUO</div>
             <div style="font-size:0.86rem; color:var(--text-muted); flex:1;">Открытые оригинальные экзамены DUO KNM (Oefenexamen 1 и 2) на государственном портале Нидерландов.</div>
-            <a class="btn btn-ghost btn-sm" href="https://www.inburgeren.nl/oefenen" target="_blank" rel="noopener noreferrer" style="text-align:center;">Открыть inburgeren.nl ↗</a>
+            <a class="btn btn-outline btn-sm" href="https://www.inburgeren.nl/oefenen" target="_blank" rel="noopener noreferrer" style="text-align:center;">Открыть inburgeren.nl ↗</a>
           </div>
         </div>
 
@@ -654,11 +660,11 @@
           <div class="facet-controls">
             <button class="facet-btn" data-action="font-minus" title="Уменьшить шрифт">A-</button>
             <button class="facet-btn" data-action="font-plus" title="Увеличить шрифт">A+</button>
-            <button class="facet-btn ${userState.autoRead ? "active" : ""}" data-action="toggle-autoread" title="Автоматически зачитывать каждый вопрос">🔊 Авто</button>
+            <button class="facet-btn ${userState.autoRead ? "active" : ""}" data-action="toggle-autoread" title="Автоматически зачитывать каждый вопрос"><span class="facet-dot"></span>🔊 Авто</button>
             ${s.mode === "exam"
-              ? `<button class="facet-btn ${s.instantCheck ? "active" : ""}" data-action="toggle-session-instant" title="Проверять ответ сразу после выбора или в конце">Проверка: ${s.instantCheck ? "сразу" : "в конце"}</button>`
+              ? `<button class="facet-btn ${s.instantCheck ? "active" : ""}" data-action="toggle-session-instant" title="Нажмите, чтобы переключить: проверять ответ сразу или в конце"><span class="facet-dot"></span>Проверка: ${s.instantCheck ? "сразу" : "в конце"}</button>`
               : ""}
-            <button class="facet-btn ${s.studyShowRu ? "active" : ""}" data-action="toggle-study-ru">RU: ${s.studyShowRu ? "ВКЛ" : "ВЫКЛ"}</button>
+            <button class="facet-btn ${s.studyShowRu ? "active" : ""}" data-action="toggle-study-ru" title="Нажмите, чтобы показать или скрыть перевод"><span class="facet-dot"></span>RU: ${s.studyShowRu ? "ВКЛ" : "ВЫКЛ"}</button>
             <button class="facet-btn" data-action="open-overview">☰ Overzicht (${answeredCount}/${s.questions.length})</button>
           </div>
         </div>
@@ -707,6 +713,7 @@
               <h2 class="question-prompt">${esc(q.questionNl)}</h2>
               ${showRuNow && q.questionRu ? `<div class="question-prompt-ru">${esc(q.questionRu)}</div>` : ""}
 
+              ${!isChecked ? `<div class="options-hint">Нажмите на один из вариантов (A, B или C):</div>` : ""}
               <div class="options-list">
                 ${optionsHtml}
               </div>
