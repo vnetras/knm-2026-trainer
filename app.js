@@ -507,8 +507,8 @@
         </section>
 
         <div class="section-head">
-          <h2>Официальные пробные экзамены (Режим DUO Facet)</h2>
-          <span class="sub">45 вопросов • 45 минут • Порог 27/45 (60%) • Проверка ответа: <b>${userState.instantCheck ? "сразу после каждого вопроса" : "в конце экзамена"}</b></span>
+          <h2>Пробные экзамены в строгом формате DUO A2</h2>
+          <span class="sub">45 вопросов • 45 минут • Без подсказок в ответах • Проверка: <b>${userState.instantCheck ? "сразу после каждого вопроса" : "в конце экзамена"}</b></span>
         </div>
         <div class="cards-grid">
           <div class="card exam-variant-card">
@@ -559,6 +559,16 @@
             <div style="font-weight:700; font-size:1.02rem; color:var(--duo-navy);">Спецблок: Новые темы 2025/2026</div>
             <div style="font-size:0.86rem; color:var(--text-muted); flex:1;">Холокост и антисемитизм, самоопределение женщин, закон выше религии/культуры, DigiD и фишинг.</div>
             <button class="btn btn-orange btn-sm" data-action="start-new2025">Тренировать новые темы</button>
+          </div>
+
+          <div class="card exam-variant-card">
+            <div class="card-meta-row">
+              <span class="tag tag-green">inburgeren.nl</span>
+              <span>Оригинал DUO</span>
+            </div>
+            <div style="font-weight:700; font-size:1.02rem; color:var(--duo-navy);">Официальные пробники DUO</div>
+            <div style="font-size:0.86rem; color:var(--text-muted); flex:1;">Открытые оригинальные экзамены DUO KNM (Oefenexamen 1 и 2) на государственном портале Нидерландов.</div>
+            <a class="btn btn-ghost btn-sm" href="https://www.inburgeren.nl/oefenen" target="_blank" rel="noopener noreferrer" style="text-align:center;">Открыть inburgeren.nl ↗</a>
           </div>
         </div>
 

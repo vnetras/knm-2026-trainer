@@ -9,8 +9,8 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionRu: "Что представляет собой Тексел (Texel)?",
     options: [
       { nl: "Een provincie in het zuiden van Nederland.", ru: "Провинция на юге Нидерландов." },
-      { nl: "Een stad in de Randstad.", ru: "Город в Рандстаде." },
-      { nl: "Een Waddeneiland in de Waddenzee.", ru: "Один из Ваттовых островов (Waddeneiland) в Ваттовом море." }
+      { nl: "Een grote stad in de Randstad.", ru: "Крупный город в Рандстаде." },
+      { nl: "Een Waddeneiland in de Waddenzee.", ru: "Один из Ваттовых островов в Ваттовом море." }
     ],
     correct: 2,
     explainNl: "Texel is het grootste Nederlandse Waddeneiland (samen met Vlieland, Terschelling, Ameland en Schiermonnikoog — ezelsbruggetje: TV-TAS).",
@@ -21,12 +21,12 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v5_22", theme: 5, visual: "geschiedenis_nl", isNew2025: false,
     contextNl: "Nederland is heel vlak, maar helemaal in het uiterste zuiden (Limburg, bij het Drielandenpunt) ligt het hoogste punt van Europees Nederland.",
     contextRu: "Нидерланды очень равнинная страна, но на самом юге (в Лимбурге, у стыка трёх границ) находится самая высокая точка европейской части страны.",
-    questionNl: "Hoe heet dit hoogste punt van Europees Nederland (~322 meter hoog)?",
-    questionRu: "Как называется самая высокая точка европейской части Нидерландов (~322 м)?",
+    questionNl: "Hoe heet dit hoogste punt van Europees Nederland?",
+    questionRu: "Как называется самая высокая точка европейской части Нидерландов?",
     options: [
-      { nl: "De Vaalserberg.", ru: "Валсерберг (de Vaalserberg)." },
-      { nl: "De Afsluitdijk.", ru: "Афслёйтдейк." },
-      { nl: "De Oosterscheldekering.", ru: "Остерсхелдекеринг." }
+      { nl: "De Vaalserberg.", ru: "Гора Валсерберг." },
+      { nl: "De Afsluitdijk.", ru: "Дамба Афслёйтдейк." },
+      { nl: "De Oosterscheldekering.", ru: "Барьер Остерсхелдекеринг." }
     ],
     correct: 0,
     explainNl: "De Vaalserberg in Zuid-Limburg (322,4 meter) is het hoogste punt van Europees Nederland, waar Nederland, België en Duitsland samenkomen (Drielandenpunt).",
@@ -40,9 +40,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Welke van deze Nederlandse steden bestond al in de Romeinse tijd?",
     questionRu: "Какой из этих нидерландских городов существовал уже в римскую эпоху?",
     options: [
-      { nl: "Nijmegen.", ru: "Неймеген (Nijmegen)." },
-      { nl: "Almere.", ru: "Алмере (Almere)." },
-      { nl: "Lelystad.", ru: "Лелистад (Lelystad)." }
+      { nl: "Nijmegen.", ru: "Неймеген." },
+      { nl: "Almere.", ru: "Алмере." },
+      { nl: "Lelystad.", ru: "Лелистад." }
     ],
     correct: 0,
     explainNl: "Nijmegen (en ook Maastricht en Utrecht) ontstond al in de Romeinse tijd. Almere (1975) en Lelystad (1967) zijn heel jonge steden in de polder Flevoland.",
@@ -90,9 +90,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Wat vraagt Sara aan bij haar huisarts of apotheek om nieuwe voorraad van hetzelfde medicijn te krijgen?",
     questionRu: "Что Сара запрашивает у врача или аптеки, чтобы получить новую упаковку тех же лекарств?",
     options: [
-      { nl: "Een herhaalrecept.", ru: "Повторный рецепт (herhaalrecept)." },
-      { nl: "Een verwijsbrief.", ru: "Направление в больницу (verwijsbrief)." },
-      { nl: "Een nieuwe zorgverzekering.", ru: "Новую медстраховку." }
+      { nl: "Een herhaalrecept.", ru: "Повторный рецепт herhaalrecept." },
+      { nl: "Een verwijsbrief.", ru: "Направление в больницу verwijsbrief." },
+      { nl: "Een nieuwe zorgverzekering.", ru: "Новую медицинскую страховку." }
     ],
     correct: 0,
     explainNl: "Met een herhaalrecept kunt u (vaak online of telefonisch zonder spreekuur) opnieuw dezelfde vaste medicijnen bestellen via huisarts of apotheek.",
@@ -123,7 +123,7 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionRu: "Кого в отделении скорой помощи (SEH) всегда принимают первым?",
     options: [
       { nl: "De patiënt die als eerste op de afdeling is binnengekomen.", ru: "Пациента, который пришёл в отделение самым первым." },
-      { nl: "De patiënt met de ernstigste en meest urgente klachten (triage).", ru: "Пациента с самым тяжёлым и срочным состоянием (triage)." },
+      { nl: "De patiënt met de ernstigste en meest urgente klachten.", ru: "Пациента с самым тяжёлым и срочным состоянием." },
       { nl: "De patiënt met de duurste aanvullende zorgverzekering.", ru: "Пациента с самой дорогой дополнительной медстраховкой." }
     ],
     correct: 1,
@@ -138,9 +138,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Hoe heet de onbetaalde zorg door familie/vrienden, en hoe heet de professionele medische zorg aan huis?",
     questionRu: "Как называется безвозмездный уход со стороны родных, и как — профессиональная медпомощь на дому?",
     options: [
-      { nl: "Mantelzorg (familie) en wijkverpleging / thuiszorg (professioneel).", ru: "Mantelzorg (родные) и wijkverpleging / thuiszorg (профессионалы)." },
-      { nl: "Kraamzorg (familie) en consultatiebureau (professioneel).", ru: "Kraamzorg (родные) и consultatiebureau (профессионалы)." },
-      { nl: "Polikliniek (familie) en huisartsenpost (professioneel).", ru: "Polikliniek (родные) и huisartsenpost (профессионалы)." }
+      { nl: "Mantelzorg en wijkverpleging.", ru: "Mantelzorg и wijkverpleging." },
+      { nl: "Kraamzorg en consultatiebureau.", ru: "Kraamzorg и consultatiebureau." },
+      { nl: "Polikliniek en huisartsenpost.", ru: "Polikliniek и huisartsenpost." }
     ],
     correct: 0,
     explainNl: "Mantelzorg is langdurige, onbetaalde zorg door familie, vrienden of buren. Thuiszorg / wijkverpleging is betaalde, professionele zorg aan huis. Ook door de vergrijzing (steeds meer ouderen) stimuleert Nederland dat ouderen zo lang mogelijk thuis blijven wonen.",
@@ -154,7 +154,7 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Hoe heet de afdeling voor korte afspraken zonder overnachting, en hoe heet het blijven slapen in het ziekenhuis?",
     questionRu: "Как называется отделение для коротких приёмов без ночёвки, и как — госпитализация с ночёвкой?",
     options: [
-      { nl: "Korte afspraak = polikliniek; blijven slapen = (ziekenhuis)opname.", ru: "Короткий приём = polikliniek; с ночёвкой = opname (госпитализация)." },
+      { nl: "Korte afspraak = polikliniek; blijven slapen = opname.", ru: "Короткий приём = polikliniek; ночёвка = opname." },
       { nl: "Korte afspraak = opname; blijven slapen = drogist.", ru: "Короткий приём = opname; ночёвка = drogist." },
       { nl: "Korte afspraak = verpleeghuis; blijven slapen = consultatiebureau.", ru: "Короткий приём = verpleeghuis; ночёвка = consultatiebureau." }
     ],
@@ -172,9 +172,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Waar moet Carlos als eerste een verklaring van vermissing afleggen voordat hij een nieuw document aanvraagt?",
     questionRu: "Где Карлос должен сначала оформить заявление об утере (verklaring van vermissing)?",
     options: [
-      { nl: "Bij de gemeente (vaak online met DigiD of aan de balie).", ru: "В муниципалитете (gemeente, онлайн с DigiD или в окне)." },
-      { nl: "Bij de Belastingdienst in het dichtstbijzijnde kantoor.", ru: "В ближайшем отделении налоговой службы (Belastingdienst)." },
-      { nl: "Nergens; hij kan zonder melding direct een nieuw paspoort kopen.", ru: "Нигде; можно без заявления сразу купить новый паспорт." }
+      { nl: "Bij de gemeente.", ru: "В муниципалитете." },
+      { nl: "Bij de politie.", ru: "В полиции." },
+      { nl: "Bij de Belastingdienst.", ru: "В налоговой службе." }
     ],
     correct: 0,
     explainNl: "Sinds enkele jaren meldt u vermissing van een Nederlands paspoort, ID-kaart of rijbewijs direct bij de gemeente (verklaring van vermissing), zodat het oude document meteen wordt geblokkeerd tegen fraude. (Let op: voor een verblijfsvergunning van de IND doet u wel eerst aangifte bij de politie!)",
@@ -188,9 +188,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Naar welke onafhankelijke instantie kan Nina nu gaan met haar klacht over de overheid?",
     questionRu: "В какой независимый орган Нина может обратиться теперь с жалобой на госучреждение?",
     options: [
-      { nl: "Naar de Nationale ombudsman.", ru: "К Национальному омбудсмену (Nationale ombudsman)." },
+      { nl: "Naar de Nationale ombudsman.", ru: "К Национальному омбудсмену." },
       { nl: "Naar de Kamer van Koophandel.", ru: "В Торговую палату." },
-      { nl: "Naar het CBR.", ru: "В CBR." }
+      { nl: "Naar het CBR.", ru: "В ведомство CBR." }
     ],
     correct: 0,
     explainNl: "De Nationale ombudsman is onafhankelijk en helpt burgers gratis bij klachten over overheidsinstanties (gemeente, Belastingdienst, UWV, politie, IND) nadat u eerst bij de instantie zelf heeft geklaagd.",
@@ -204,9 +204,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Mag Kees weigeren om te blazen bij een alcoholcontrole van de politie?",
     questionRu: "Имеет ли Кеес право отказаться дуть в алкотестер полиции?",
     options: [
-      { nl: "Ja, als hij rustig uitlegt dat hij maar één biertje op heeft.", ru: "Да, если спокойно объяснит, что выпил лишь один бокал пива." },
-      { nl: "Nee, meewerken is wettelijk verplicht; weigeren is strafbaar.", ru: "Нет, пройти тест обязательно по закону; отказ наказуем." },
-      { nl: "Alleen beginnende bestuurders zijn wettelijk verplicht te blazen.", ru: "Дуть в алкотестер по закону обязаны только новички." }
+      { nl: "Ja, als hij rustig uitlegt dat hij maar één biertje op heeft.", ru: "Да, если спокойно объяснит, что выпил один бокал пива." },
+      { nl: "Nee, meewerken is wettelijk verplicht en weigeren is strafbaar.", ru: "Нет, пройти тест обязательно по закону, а отказ наказуем." },
+      { nl: "Nee, maar die plicht geldt voor beginnende bestuurders.", ru: "Нет, но эта обязанность действует для начинающих водителей." }
     ],
     correct: 1,
     explainNl: "Elke bestuurder (auto, scooter én fiets!) is verplicht mee te werken aan een blaastest. Weigeren is strafbaar en leidt tot een zware boete of invordering van het rijbewijs.",
@@ -220,7 +220,7 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Waar dient Nora haar aanvraag voor naturalisatie in?",
     questionRu: "Куда Нора подаёт заявление на натурализацию (гражданство)?",
     options: [
-      { nl: "Bij haar eigen gemeente.", ru: "В свой муниципалитет (gemeente)." },
+      { nl: "Bij haar eigen gemeente.", ru: "В свой муниципалитет." },
       { nl: "Bij de lokale politie.", ru: "В местную полицию." },
       { nl: "Bij de Tweede Kamer.", ru: "Во Вторую палату парламента." }
     ],
@@ -236,9 +236,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Wie helpt inwoners gratis bij moeilijke brieven, formulieren en uitkeringen?",
     questionRu: "Кто бесплатно помогает жителям с трудными письмами, формулярами и пособиями?",
     options: [
-      { nl: "Sociaal raadslieden (via de gemeente).", ru: "Социальные консультанты (sociaal raadslieden)." },
-      { nl: "De eigen huisarts of apotheker.", ru: "Семейный врач или аптекарь." },
-      { nl: "De landelijke Huurcommissie.", ru: "Национальная жилищная комиссия." }
+      { nl: "Sociaal raadslieden.", ru: "Социальные консультанты." },
+      { nl: "De eigen huisarts.", ru: "Семейный врач." },
+      { nl: "De Huurcommissie.", ru: "Жилищная комиссия." }
     ],
     correct: 0,
     explainNl: "Sociaal raadslieden bieden gratis, onafhankelijke hulp bij overheidsbrieven, toeslagen, uitkeringen, belastingen en schulden.",
@@ -254,9 +254,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Wie kiest in Nederland de 75 leden van de Eerste Kamer?",
     questionRu: "Кто в Нидерландах избирает 75 членов Первой палаты (Eerste Kamer)?",
     options: [
-      { nl: "De Provinciale Staten (en kiescolleges Caribisch Nederland).", ru: "Провинциальные штаты (и коллегии Карибских Нидерландов)." },
-      { nl: "De koning persoonlijk samen met de minister-president.", ru: "Король лично совместно с премьер-министром." },
-      { nl: "De burgemeesters van de vier grootste steden van het land.", ru: "Мэры четырёх крупнейших городов Нидерландов." }
+      { nl: "De leden van de Provinciale Staten.", ru: "Члены Провинциальных штатов." },
+      { nl: "De koning samen met de minister-president.", ru: "Король вместе с премьер-министром." },
+      { nl: "De burgemeesters van de grootste steden.", ru: "Мэры крупнейших городов страны." }
     ],
     correct: 0,
     explainNl: "De Eerste Kamer wordt indirect (getrapt) gekozen door de Provinciale Staten (die elke 4 jaar door de Nederlandse kiezers worden gekozen).",
@@ -270,7 +270,7 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Hoe heet deze periode waarin partijen onderhandelen om samen een nieuw kabinet te vormen?",
     questionRu: "Как называется период переговоров партий для создания нового правительства (кабинета)?",
     options: [
-      { nl: "De kabinetsformatie.", ru: "Формирование кабинета (formatie)." },
+      { nl: "De kabinetsformatie.", ru: "Формирование кабинета formatie." },
       { nl: "De parlementaire oppositie.", ru: "Парламентская оппозиция." },
       { nl: "De wettelijke naturalisatie.", ru: "Процедура натурализации." }
     ],
@@ -286,9 +286,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Wat kan deze persoon volgens de Nederlandse rechtsstaat doen?",
     questionRu: "Что этот человек может сделать в рамках правового государства?",
     options: [
-      { nl: "In hoger beroep gaan bij een hogere rechter (gerechtshof).", ru: "Подать апелляцию (hoger beroep) в вышестоящий суд." },
-      { nl: "De Tweede Kamer vragen om het vonnis direct te schrappen.", ru: "Попросить Вторую палату парламента отменить приговор." },
-      { nl: "De uitspraak van de rechter negeren als hij het oneens is.", ru: "Проигнорировать приговор суда, если он с ним не согласен." }
+      { nl: "In hoger beroep gaan bij een hogere rechter.", ru: "Подать апелляцию в вышестоящий суд." },
+      { nl: "De Tweede Kamer vragen om het vonnis te schrappen.", ru: "Попросить Вторую палату парламента отменить приговор." },
+      { nl: "De uitspraak van de rechter negeren als hij het oneens is.", ru: "Проигнорировать приговор суда при несогласии." }
     ],
     correct: 0,
     explainNl: "In Nederland kunt u tegen bijna elke uitspraak van de rechtbank in hoger beroep gaan bij het gerechtshof (en daarna eventueel in cassatie bij de Hoge Raad).",
@@ -381,10 +381,10 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v1_24", theme: 1, visual: "werk_contract", isNew2025: false,
     contextNl: "Karim werkt in een groot bedrijf met 120 medewerkers. Het bedrijf wil de werktijden van alle werknemers veranderen.",
     contextRu: "Карим работает в крупной компании со 120 сотрудниками. Руководство хочет изменить график работы всех сотрудников.",
-    questionNl: "Welk orgaan binnen een bedrijf (vanaf 50 medewerkers) praat namens het personeel mee met de directie?",
-    questionRu: "Какой орган внутри компании (от 50 сотрудников) представляет интересы работников перед руководством?",
+    questionNl: "Welk orgaan binnen een groot bedrijf praat namens het personeel mee met de directie?",
+    questionRu: "Какой орган внутри крупной компании представляет интересы сотрудников перед руководством?",
     options: [
-      { nl: "De ondernemingsraad (OR).", ru: "Совет работников (ondernemingsraad — OR)." },
+      { nl: "De ondernemingsraad.", ru: "Совет работников ondernemingsraad." },
       { nl: "De Tweede Kamer.", ru: "Вторая палата парламента." },
       { nl: "De gemeenteraad.", ru: "Муниципальный совет." }
     ],
@@ -397,12 +397,12 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v1_25", theme: 1, visual: "werk_loonstrook", isNew2025: false,
     contextNl: "Nadia werkt 40 uur per week. Zij wil weten op hoeveel betaalde vakantiedagen zij wettelijk minimaal recht heeft per jaar.",
     contextRu: "Надя работает 40 часов в неделю. Она хочет узнать, на сколько оплачиваемых дней отпуска в год она имеет право по закону минимум.",
-    questionNl: "Hoeveel wettelijke vakantiedagen heeft een fulltime werknemer (5 dagen per week) minimaal per jaar?",
-    questionRu: "Сколько минимальных оплачиваемых отпускных дней в год положено по закону при полной занятости (5 дней/неделю)?",
+    questionNl: "Hoeveel wettelijke vakantiedagen heeft een fulltime werknemer minimaal per jaar?",
+    questionRu: "Сколько минимальных оплачиваемых отпускных дней в год положено сотруднику на полной ставке?",
     options: [
-      { nl: "Minimaal 20 betaalde vakantiedagen (4 werkweken).", ru: "Минимум 20 оплачиваемых дней (4 рабочие недели)." },
-      { nl: "Maximaal 5 betaalde vakantiedagen per kalenderjaar.", ru: "Максимум 5 оплачиваемых дней в календарном году." },
-      { nl: "Geen betaalde dagen; vakantie is altijd onbetaald.", ru: "Нисколько; отпуск в Нидерландах всегда неоплачиваемый." }
+      { nl: "Minimaal 20 betaalde vakantiedagen.", ru: "Минимум 20 оплачиваемых дней." },
+      { nl: "Minimaal 10 betaalde vakantiedagen.", ru: "Минимум 10 оплачиваемых дней." },
+      { nl: "Maximaal 15 betaalde vakantiedagen.", ru: "Максимум 15 оплачиваемых дней." }
     ],
     correct: 0,
     explainNl: "In Nederland heeft iedere werknemer wettelijk recht op minimaal 4 keer het aantal werkuren per week aan betaalde vakantie (bij fulltime 5 dagen = 20 dagen; veel cao's geven 25 dagen).",
@@ -434,8 +434,8 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Mag Hassan tijdens het fietsen zijn telefoon in zijn hand vasthouden om het bericht te lezen?",
     questionRu: "Можно ли Хассану держать телефон в руке во время езды на велосипеде?",
     options: [
-      { nl: "Ja, het verbod geldt alleen voor bestuurders van een auto.", ru: "Да, этот запрет касается только водителей автомобилей." },
-      { nl: "Nee, vasthouden op de fiets is verboden; hij moet eerst stilstaan.", ru: "Нет, держать телефон на велосипеде запрещено; нужно остановиться." },
+      { nl: "Ja, het verbod geldt voor bestuurders van een auto.", ru: "Да, этот запрет действует для водителей автомобилей." },
+      { nl: "Nee, vasthouden op de fiets is verboden en hij moet eerst stilstaan.", ru: "Нет, держать телефон на велосипеде запрещено, нужно остановиться." },
       { nl: "Ja, zolang hij rustig op een apart fietspad blijft fietsen.", ru: "Да, если он спокойно едет по отдельной велодорожке." }
     ],
     correct: 1,
@@ -447,8 +447,8 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v2_23", theme: 2, visual: "normen_samen", isNew2025: false,
     contextNl: "Op het werk is Fatima jarig. In sommige landen trakteert de baas of trakteren de collega's de jarige.",
     contextRu: "У Фатимы день рождения на работе. В некоторых странах именинника угощают коллеги или начальник.",
-    questionNl: "Wie trakteert er in Nederland op het werk (of op school) wanneer iemand jarig is?",
-    questionRu: "Кто в Нидерландах обычно угощает (trakteert) на работе или в школе в день рождения?",
+    questionNl: "Wie trakteert er in Nederland meestal op het werk wanneer iemand jarig is?",
+    questionRu: "Кто в Нидерландах обычно угощает коллег на работе в день рождения?",
     options: [
       { nl: "De jarige zelf neemt taart of iets lekkers mee.", ru: "Сам именинник приносит торт или угощение." },
       { nl: "De directeur betaalt altijd een uitgebreide lunch.", ru: "Директор всегда оплачивает праздничный обед." },
@@ -467,8 +467,8 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionRu: "Куда в Нидерландах можно официально сообщить о дискриминации и получить бесплатную помощь?",
     options: [
       { nl: "Bij discriminatie.nl, het College voor de Rechten van de Mens of de politie.", ru: "На discriminatie.nl, в College voor de Rechten van de Mens или в полицию." },
-      { nl: "Alleen bij de woningcorporatie of de lokale huurdersvereniging.", ru: "Только в жилищную корпорацию или местный союз арендаторов." },
-      { nl: "Alleen bij het consultatiebureau of de eigen zorgverzekeraar.", ru: "Только в детскую консультацию или свою страховую компанию." }
+      { nl: "Bij de woningcorporatie of de lokale huurdersvereniging.", ru: "В жилищную корпорацию или местный союз арендаторов." },
+      { nl: "Bij het consultatiebureau of de eigen zorgverzekeraar.", ru: "В детскую консультацию или свою страховую компанию." }
     ],
     correct: 0,
     explainNl: "Elke gemeente is aangesloten bij een gratis antidiscriminatievoorziening (discriminatie.nl). Daarnaast oordeelt het College voor de Rechten van de Mens over gelijke behandeling, en bij strafbare feiten doet u aangifte bij de politie.",
@@ -500,9 +500,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Wat kan er gebeuren als u afval te vroeg of verkeerd op straat zet?",
     questionRu: "Что может произойти, если выставить мусор на улицу раньше срока или в неположенном месте?",
     options: [
-      { nl: "De gemeente (handhaving / boa) kan een hoge boete geven.", ru: "Муниципальная инспекция (handhaving / boa) может выписать крупный штраф." },
-      { nl: "Niets, de buren of de gemeente ruimen het altijd gratis op.", ru: "Ничего, соседи или муниципалитет всегда убирают это бесплатно." },
-      { nl: "De afvalophaler geeft alleen een waarschuwing zonder kosten.", ru: "Служба вывоза мусора лишь выдаёт бесплатное предупреждение." }
+      { nl: "De gemeente kan een hoge boete geven.", ru: "Муниципалитет может выписать крупный штраф." },
+      { nl: "De buren of de gemeente ruimen het gratis op.", ru: "Соседи или муниципалитет убирают это бесплатно." },
+      { nl: "De afvalophaler geeft een waarschuwing zonder kosten.", ru: "Служба вывоза мусора выдаёт бесплатное предупреждение." }
     ],
     correct: 0,
     explainNl: "Elke gemeente heeft vaste afvaldagen en -tijden (afvalkalender). Afval te vroeg buiten zetten of naast een volle container plaatsen leidt tot boetes van de handhaving (boa).",
@@ -516,7 +516,7 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Waar vraagt Mohammed een parkeervergunning voor bewoners aan?",
     questionRu: "Где Мохаммед оформляет парковочное разрешение для жителя (parkeervergunning)?",
     options: [
-      { nl: "Bij de gemeente.", ru: "В муниципалитете (gemeente)." },
+      { nl: "Bij de gemeente.", ru: "В муниципалитете." },
       { nl: "Bij de politie.", ru: "В полиции." },
       { nl: "Bij de woningcorporatie.", ru: "В жилищной корпорации." }
     ],
@@ -529,8 +529,8 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v3_23", theme: 3, visual: "wonen_huis", isNew2025: false,
     contextNl: "De eigenaar van het appartement dat Hassan al 3 jaar huurt verkoopt het gebouw aan een nieuwe eigenaar. De nieuwe eigenaar zegt: 'U moet er volgende maand uit!'",
     contextRu: "Владелец квартиры, которую Хассан снимает уже 3 года, продаёт дом новому собственнику. Новый владелец заявляет: «В следующем месяце съезжайте!»",
-    questionNl: "Wat betekent 'koop breekt geen huur' (huurbescherming) in Nederland?",
-    questionRu: "Что означает принцип «koop breekt geen huur» (защита арендатора) в Нидерландах?",
+    questionNl: "Wat betekent de regel 'koop breekt geen huur' in Nederland?",
+    questionRu: "Что означает правило «продажа не отменяет аренду» в Нидерландах?",
     options: [
       { nl: "Het vaste huurcontract blijft gewoon geldig bij de nieuwe eigenaar.", ru: "Постоянный договор аренды сохраняет силу при новом владельце." },
       { nl: "Bij verkoop van de woning moet de huurder binnen zeven dagen vertrekken.", ru: "При продаже квартиры арендатор обязан съехать в течение семи дней." },
@@ -548,9 +548,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Wie kan gratis helpen als neutrale bemiddelaar bij een burenconflict?",
     questionRu: "Кто может бесплатно выступить нейтральным посредником в споре между соседями?",
     options: [
-      { nl: "Buurtbemiddeling (via de gemeente).", ru: "Служба медиации (buurtbemiddeling)." },
-      { nl: "De Belastingdienst (Toeslagen).", ru: "Налоговая служба (Belastingdienst)." },
-      { nl: "De Dienst Uitvoering Onderwijs (DUO).", ru: "Служба образования (DUO)." }
+      { nl: "Buurtbemiddeling.", ru: "Служба соседской медиации." },
+      { nl: "De Belastingdienst.", ru: "Налоговая служба." },
+      { nl: "DUO.", ru: "Служба образования DUO." }
     ],
     correct: 0,
     explainNl: "Buurtbemiddeling is gratis in de meeste gemeenten: getrainde vrijwillige bemiddelaars helpen buren om samen een oplossing te vinden zonder rechtszaak.",
@@ -582,7 +582,7 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Welke functionaris van de gemeente controleert of kinderen tussen 5 en 18 jaar naar school gaan?",
     questionRu: "Какой сотрудник муниципалитета контролирует, чтобы дети от 5 до 18 лет посещали школу?",
     options: [
-      { nl: "De leerplichtambtenaar.", ru: "Инспектор по обязательному образованию (leerplichtambtenaar)." },
+      { nl: "De leerplichtambtenaar.", ru: "Инспектор по образованию." },
       { nl: "De wethouder van verkeer.", ru: "Чиновник по транспорту." },
       { nl: "De huisarts.", ru: "Семейный врач." }
     ],
@@ -595,8 +595,8 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v8_22", theme: 8, visual: "onderwijs_school", isNew2025: false,
     contextNl: "In Nederland vallen de zomervakanties van scholen niet voor het hele land precies in dezelfde weken.",
     contextRu: "В Нидерландах летние школьные каникулы не совпадают в точности по датам во всей стране.",
-    questionNl: "Waarom is Nederland voor schoolvakanties verdeeld in drie regio's (Noord, Midden en Zuid)?",
-    questionRu: "Почему для школьных каникул Нидерланды разделены на три региона (Север, Центр, Юг)?",
+    questionNl: "Waarom is Nederland voor schoolvakanties verdeeld in drie regio's?",
+    questionRu: "Почему Нидерланды разделены на три региона по датам школьных каникул?",
     options: [
       { nl: "Om grote files en overvolle vakantieparken te voorkomen.", ru: "Чтобы избежать огромных пробок и переполненности курортов." },
       { nl: "Omdat leerlingen in het noorden korter naar school hoeven.", ru: "Потому что школьники на севере страны учатся меньше недель." },
@@ -611,8 +611,8 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v8_23", theme: 8, visual: "onderwijs_school", isNew2025: false,
     contextNl: "Op de basisschool van het kind van Samir is er een medezeggenschapsraad (MR) en een ouderraad (OR).",
     contextRu: "В начальной школе ребёнка Самира есть medezeggenschapsraad (MR) и ouderraad (OR).",
-    questionNl: "Wat doet de medezeggenschapsraad (MR) op een school?",
-    questionRu: "Чем занимается medezeggenschapsraad (MR) в школе?",
+    questionNl: "Wat doet de medezeggenschapsraad op een school?",
+    questionRu: "Чем занимается школьный совет medezeggenschapsraad?",
     options: [
       { nl: "Ouders en leraren praten mee over het schoolbeleid.", ru: "Родители и учителя участвуют в обсуждении политики школы." },
       { nl: "Ze geeft de rapportcijfers aan alle leerlingen op school.", ru: "Она выставляет итоговые оценки всем ученикам школы." },
@@ -627,12 +627,12 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     id: "v8_24", theme: 8, visual: "onderwijs_school", isNew2025: false,
     contextNl: "Een 13-jarig meisje komt nieuw in Nederland wonen en spreekt nog geen Nederlands.",
     contextRu: "13-летняя девочка только что переехала в Нидерланды и ещё не говорит по-нидерландски.",
-    questionNl: "Naar welke speciale klas gaat een nieuwkomer van 12–18 jaar meestal eerst (1 tot 2 jaar) om intensief Nederlands te leren?",
-    questionRu: "В какой специальный класс обычно сначала (на 1–2 года) идёт подросток-новоприбывший (12–18 лет), чтобы интенсивно выучить нидерландский?",
+    questionNl: "Naar welke speciale klas gaat een nieuwkomer van 12 tot 18 jaar meestal eerst om intensief Nederlands te leren?",
+    questionRu: "В какой специальный класс обычно сначала идёт подросток-новоприбывший 12–18 лет для интенсивного изучения языка?",
     options: [
-      { nl: "De Internationale Schakelklas (ISK).", ru: "Международный адаптационный класс — Internationale Schakelklas (ISK)." },
-      { nl: "Direct naar de universiteit (wo).", ru: "Сразу в университет (wo)." },
-      { nl: "Het consultatiebureau.", ru: "В детскую консультацию." }
+      { nl: "De Internationale Schakelklas.", ru: "Международный переходный класс ISK." },
+      { nl: "De reguliere basisschool.", ru: "Обычная начальная школа." },
+      { nl: "Het mbo-opleidingscentrum.", ru: "Колледж mbo." }
     ],
     correct: 0,
     explainNl: "Nieuwkomers van 12 tot 18 jaar starten meestal op de ISK (Internationale Schakelklas), waar zij intensief Nederlands leren om daarna door te stromen naar vmbo, havo, vwo of mbo. (Voor 4–12 jaar heet dit vaak een taalklas/nieuwkomersklas.)",
@@ -646,9 +646,9 @@ window.KNM_QUESTIONS_VIDEO_EXTRA = [
     questionNl: "Is het in Nederland mogelijk om als volwassene een opleiding of omscholing te volgen?",
     questionRu: "Возможно ли в Нидерландах во взрослом возрасте пройти обучение или переквалификацию (omscholing)?",
     options: [
-      { nl: "Ja, via mbo/hbo in deeltijd, de werkgever of het Leerwerkloket.", ru: "Да, через заочное обучение mbo/hbo, работодателя или Leerwerkloket." },
-      { nl: "Nee, na je 25e mag je in Nederland geen erkend diploma meer halen.", ru: "Нет, после 25 лет в Нидерландах нельзя получать официальный диплом." },
-      { nl: "Alleen mensen zonder werk of kinderen mogen zich laten omscholen.", ru: "Пройти переквалификацию могут только люди без работы и детей." }
+      { nl: "Ja, via deeltijdonderwijs, de werkgever of het Leerwerkloket.", ru: "Да, через заочное обучение, работодателя или Leerwerkloket." },
+      { nl: "Nee, na je 25e mag je geen erkend diploma meer halen.", ru: "Нет, после 25 лет нельзя получать официальный диплом." },
+      { nl: "Ja, maar alleen voor mensen zonder werk of kinderen.", ru: "Да, но только для людей без работы и детей." }
     ],
     correct: 0,
     explainNl: "In Nederland geldt 'een leven lang ontwikkelen'. Via het gratis Leerwerkloket (samenwerking van UWV, gemeenten en onderwijs) krijgen volwassenen gratis loopbaan- en scholingsadvies.",

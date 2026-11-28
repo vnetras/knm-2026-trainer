@@ -8,9 +8,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Waarom krijgt Karim minder geld op zijn rekening dan zijn brutoloon?",
     questionRu: "Почему Карим получает на счёт меньше денег, чем указано в brutoloon?",
     options: [
-      { nl: "De werkgever heeft een fout gemaakt bij het overmaken.", ru: "Работодатель ошибся при переводе." },
-      { nl: "De werkgever houdt eerst belasting en premies in; Karim ontvangt het nettoloon.", ru: "Работодатель сначала удерживает налоги и взносы; Карим получает nettoloon." },
-      { nl: "Tijdens de eerste maand krijgt een werknemer altijd maar 70% van het loon.", ru: "В первый месяц работник всегда получает только 70% зарплаты." }
+      { nl: "De werkgever heeft een fout gemaakt bij het overmaken.", ru: "Работодатель допустил ошибку при переводе зарплаты." },
+      { nl: "De werkgever houdt eerst belasting en premies in.", ru: "Работодатель сначала удерживает налоги и взносы." },
+      { nl: "De eerste maand houdt de werkgever 30 procent als borg in.", ru: "В первый месяц работодатель удерживает 30% в качестве залога." }
     ],
     correct: 1,
     explainNl: "De werkgever houdt loonheffing (belasting en sociale premies) in van het brutoloon. Het bedrag dat overblijft is het nettoloon.",
@@ -24,9 +24,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Mag de werkgever een proeftijd opnemen in een contract van 6 maanden?",
     questionRu: "Имеет ли работодатель право ставить испытательный срок в контракте на 6 месяцев?",
     options: [
-      { nl: "Nee, bij een contract van 6 maanden of korter is een proeftijd wettelijk verboden.", ru: "Нет, при контракте на 6 месяцев или короче испытательный срок запрещён законом." },
-      { nl: "Ja, bij elk contract mag een proeftijd van maximaal twee maanden staan.", ru: "Да, в любом контракте разрешён испытательный срок до 2 месяцев." },
-      { nl: "Alleen als Amira jonger is dan 21 jaar.", ru: "Только если Амире меньше 21 года." }
+      { nl: "Nee, bij een contract van 6 maanden of korter mag geen proeftijd.", ru: "Нет, при контракте на 6 месяцев или короче испытательный срок запрещён." },
+      { nl: "Ja, bij een contract van 6 maanden mag één maand proeftijd.", ru: "Да, при контракте на 6 месяцев разрешён один месяц испытательного срока." },
+      { nl: "Ja, als de werkgever en werknemer dat samen schriftelijk afspreken.", ru: "Да, если работодатель и работник письменно договорятся об этом." }
     ],
     correct: 0,
     explainNl: "Volgens de Nederlandse wet mag er géén proeftijd staan in een tijdelijk contract van 6 maanden of korter.",
@@ -53,12 +53,12 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t1_04", theme: 1, visual: "werk_contract", isNew2025: false,
     contextNl: "Nadia werkt al vier jaar in een hotel. Het hotel gaat failliet en Nadia wordt buiten haar schuld ontslagen.",
     contextRu: "Надя работает в отеле уже 4 года. Отель банкротится, и Надю увольняют не по её вине.",
-    questionNl: "Waar moet Nadia een werkloosheidsuitkering (WW) aanvragen?",
-    questionRu: "Куда Надя должна обратиться за пособием по безработице (WW)?",
+    questionNl: "Waar moet Nadia een werkloosheidsuitkering aanvragen?",
+    questionRu: "Куда Надя должна подать заявление на пособие по безработице?",
     options: [
-      { nl: "Bij de Belastingdienst.", ru: "В налоговую службу (Belastingdienst)." },
+      { nl: "Bij de Belastingdienst.", ru: "В налоговую службу." },
       { nl: "Bij het UWV.", ru: "В ведомство UWV." },
-      { nl: "Bij de Sociale Verzekeringsbank (SVB).", ru: "В банк соцстрахования (SVB)." }
+      { nl: "Bij de Sociale Verzekeringsbank.", ru: "В банк соцстрахования SVB." }
     ],
     correct: 1,
     explainNl: "Het UWV regelt de WW-uitkering als u buiten uw eigen schuld werkloos wordt en voldoende arbeidsverleden heeft.",
@@ -73,7 +73,7 @@ window.KNM_QUESTIONS_1_4 = [
     questionRu: "Какое пособие может запросить Хассан и где?",
     options: [
       { nl: "Een WW-uitkering bij het UWV.", ru: "Пособие WW в UWV." },
-      { nl: "Een bijstandsuitkering bij de gemeente.", ru: "Социальное пособие bijstand в муниципалитете (gemeente)." },
+      { nl: "Een bijstandsuitkering bij de gemeente.", ru: "Социальное пособие bijstand в муниципалитете." },
       { nl: "Een AOW-uitkering bij de SVB.", ru: "Пенсию AOW в SVB." }
     ],
     correct: 1,
@@ -88,9 +88,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat is het grootste risico als Elena dit 'zwarte werk' aanneemt?",
     questionRu: "Каков главный риск, если Елена согласится на эту «чёрную» работу?",
     options: [
-      { nl: "Het is illegaal: ze riskeert een boete en is niet verzekerd bij ziekte.", ru: "Это незаконно: ей грозит штраф, и она не застрахована при болезни." },
-      { nl: "Ze verliest binnen één dag automatisch haar verblijfsvergunning in Nederland.", ru: "Она автоматически теряет свой ВНЖ в Нидерландах в течение одного дня." },
-      { nl: "Er is geen risico zolang ze minder dan acht uur per week werkt.", ru: "Никакого риска нет, пока она работает меньше восьми часов в неделю." }
+      { nl: "Ze riskeert een boete en is niet verzekerd bij ziekte.", ru: "Ей грозит штраф, и она не застрахована при болезни." },
+      { nl: "Ze verliest direct haar verblijfsvergunning in Nederland.", ru: "Она сразу теряет вид на жительство в Нидерландах." },
+      { nl: "Ze betaalt dubbel zoveel belasting aan de gemeente.", ru: "Она платит двойной налог в муниципалитет." }
     ],
     correct: 0,
     explainNl: "Zwart werken is verboden. U betaalt geen belasting en premies, bouwt geen rechten op en kunt een hoge boete krijgen.",
@@ -105,8 +105,8 @@ window.KNM_QUESTIONS_1_4 = [
     questionRu: "Как называется эта обязательная по закону доплата?",
     options: [
       { nl: "De zorgtoeslag.", ru: "Субсидия zorgtoeslag." },
-      { nl: "Het vakantiegeld.", ru: "Отпускные (vakantiegeld)." },
-      { nl: "De kinderbijslag.", ru: "Детское пособие (kinderbijslag)." }
+      { nl: "Het vakantiegeld.", ru: "Отпускные vakantiegeld." },
+      { nl: "De kinderbijslag.", ru: "Детское пособие kinderbijslag." }
     ],
     correct: 1,
     explainNl: "Elke werknemer in Nederland heeft wettelijk recht op minimaal 8% vakantiegeld over het brutoloon, meestal uitbetaald in mei.",
@@ -120,9 +120,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat moet Leyla laten doen?",
     questionRu: "Что должна сделать Лейла?",
     options: [
-      { nl: "Een diplomawaardering aanvragen via IDW (SBB/Nuffic).", ru: "Заказать оценку диплома (diplomawaardering) через IDW." },
-      { nl: "Een nieuw diploma kopen bij de gemeente.", ru: "Купить новый диплом в муниципалитете." },
-      { nl: "Alleen haar diploma zelf vertalen met een vertaalapp.", ru: "Просто самой перевести диплом в переводчике." }
+      { nl: "Een diplomawaardering aanvragen via IDW.", ru: "Заказать оценку диплома через IDW." },
+      { nl: "Een nieuw diploma aanvragen bij de gemeente.", ru: "Запросить новый диплом в муниципалитете." },
+      { nl: "Haar diploma zelf laten vertalen door een vriend.", ru: "Попросить знакомого перевести диплом." }
     ],
     correct: 0,
     explainNl: "Via Internationale Diplomawaardering (IDW) kunt u uw buitenlandse diploma officieel laten vergelijken met het Nederlandse onderwijssysteem.",
@@ -168,9 +168,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Waar moet Yusuf zijn nieuwe bedrijf eerst officieel inschrijven?",
     questionRu: "Где Юсуф должен сначала официально зарегистрировать свой бизнес?",
     options: [
-      { nl: "Bij het UWV (Werkbedrijf).", ru: "В ведомстве по труду (UWV)." },
-      { nl: "Bij de Kamer van Koophandel (KvK).", ru: "В Торговой палате (KvK)." },
-      { nl: "Bij de Immigratie- en Naturalisatiedienst.", ru: "В иммиграционной службе (IND)." }
+      { nl: "Bij het UWV.", ru: "В ведомстве UWV." },
+      { nl: "Bij de Kamer van Koophandel.", ru: "В Торговой палате KvK." },
+      { nl: "Bij de IND.", ru: "В иммиграционной службе IND." }
     ],
     correct: 1,
     explainNl: "Elke ondernemer of zzp'er in Nederland moet zijn bedrijf inschrijven in het Handelsregister van de Kamer van Koophandel (KvK).",
@@ -197,12 +197,12 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t1_13", theme: 1, visual: "werk_contract", isNew2025: false,
     contextNl: "Tarik heeft een sollicitatiegesprek bij een logistiek bedrijf. De interviewer vraagt of hij het goed vindt om een VOG aan te leveren.",
     contextRu: "Тарик проходит собеседование в логистической компании. Рекрутер спрашивает, готов ли он предоставить VOG.",
-    questionNl: "Wat is een VOG (Verklaring Omtrent het Gedrag)?",
+    questionNl: "Wat is een VOG?",
     questionRu: "Что такое VOG?",
     options: [
       { nl: "Een verklaring dat uw verleden geen bezwaar is voor deze baan.", ru: "Справка о том, что ваше прошлое не мешает работе на этой должности." },
-      { nl: "Een medische verklaring van de huisarts dat u gezond genoeg bent.", ru: "Медицинская справка от семейного врача о состоянии здоровья." },
-      { nl: "Een officieel diploma dat u het inburgeringsexamen hebt gehaald.", ru: "Официальный диплом о сдаче экзамена по интеграции inburgering." }
+      { nl: "Een medische verklaring van de huisarts dat u gezond bent.", ru: "Медицинская справка от семейного врача о состоянии здоровья." },
+      { nl: "Een officieel bewijs dat u uw inburgeringsexamen hebt gehaald.", ru: "Официальное подтверждение сдачи экзамена inburgering." }
     ],
     correct: 0,
     explainNl: "Een VOG is een verklaring van Justis dat uw gedrag in het verleden geen bezwaar vormt voor het uitvoeren van een bepaalde functie (bijv. in onderwijs, zorg of transport).",
@@ -232,9 +232,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat zegt de Nederlandse wet over deze situatie?",
     questionRu: "Что говорит нидерландский закон о такой ситуации?",
     options: [
-      { nl: "Hana moet toestemming vragen aan haar schoonvader zolang ze daar woont.", ru: "Хана должна спросить разрешения у свёкра, пока живёт с его семьёй." },
-      { nl: "Hana beslist helemaal zelf of zij werkt; dat hoort bij zelfbeschikking.", ru: "Хана сама решает, работать ли ей — это её право на самоопределение." },
-      { nl: "Haar echtgenoot moet vooraf schriftelijk akkoord geven aan de werkgever.", ru: "Её муж обязан заранее дать письменное согласие работодателю." }
+      { nl: "Hana moet toestemming vragen aan haar schoonvader.", ru: "Хана должна получить разрешение у свёкра." },
+      { nl: "Hana beslist helemaal zelf of zij gaat werken.", ru: "Хана сама решает, выходить ли ей на работу." },
+      { nl: "Haar echtgenoot moet vooraf akkoord geven aan de werkgever.", ru: "Её муж обязан заранее дать согласие работодателю." }
     ],
     correct: 1,
     explainNl: "In Nederland hebben mannen en vrouwen gelijke rechten en zelfbeschikkingsrecht. Niemand mag een vrouw verbieden om te werken of eigen geld te verdienen.",
@@ -281,8 +281,8 @@ window.KNM_QUESTIONS_1_4 = [
     questionRu: "На что Ева имеет право по закону?",
     options: [
       { nl: "Op minimaal 16 weken betaald zwangerschaps- en bevallingsverlof.", ru: "Минимум на 16 недель оплачиваемого декретного отпуска." },
-      { nl: "Alleen op onbetaald verlof van vier weken.", ru: "Только на 4 недели неоплачиваемого отпуска." },
-      { nl: "De werkgever mag haar ontslaan zodra zij zwanger is.", ru: "Работодатель может уволить её, как только она забеременела." }
+      { nl: "Op maximaal vier weken onbetaald verlof rond de bevalling.", ru: "Максимум на четыре недели неоплачиваемого отпуска." },
+      { nl: "Op doorbetaling van de helft van haar loon gedurende acht weken.", ru: "На выплату половины зарплаты в течение восьми недель." }
     ],
     correct: 0,
     explainNl: "Zwangere werknemers hebben wettelijk recht op minimaal 16 weken betaald zwangerschaps- en bevallingsverlof en zijn beschermd tegen ontslag wegens zwangerschap.",
@@ -296,9 +296,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Krijgt Omar een WW-uitkering van het UWV?",
     questionRu: "Получит ли Омар пособие по безработице WW от UWV?",
     options: [
-      { nl: "Ja, iedereen die geen werk heeft krijgt automatisch WW.", ru: "Да, каждый безработный автоматически получает WW." },
-      { nl: "Nee, want hij is door eigen schuld (verwijtbaar) werkloos geworden.", ru: "Нет, потому что он стал безработным по собственной инициативе/вине." },
-      { nl: "Ja, maar pas na één week wachten.", ru: "Да, но только после одной недели ожидания." }
+      { nl: "Ja, iedereen zonder baan krijgt automatisch WW.", ru: "Да, каждый человек без работы автоматически получает WW." },
+      { nl: "Nee, hij is zelf gestopt met zijn werk.", ru: "Нет, он уволился по собственному желанию." },
+      { nl: "Ja, maar hij moet eerst vier weken wachten.", ru: "Да, но сначала ему нужно подождать четыре недели." }
     ],
     correct: 1,
     explainNl: "Als u zelf ontslag neemt zonder dringende reden, bent u verwijtbaar werkloos en krijgt u géén WW-uitkering.",
@@ -309,11 +309,11 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t1_20", theme: 1, visual: "werk_loonstrook", isNew2025: false,
     contextNl: "De heer De Vries wordt 67 jaar en stopt met werken. Hij heeft 40 jaar in Nederland gewoond en gewerkt.",
     contextRu: "Господину де Врису исполняется 67 лет, и он выходит на пенсию. Он 40 лет жил и работал в Нидерландах.",
-    questionNl: "Welk basispensioen krijgt hij van de overheid (via de SVB)?",
-    questionRu: "Какую базовую государственную пенсию он получает через SVB?",
+    questionNl: "Welk basispensioen krijgt hij van de overheid?",
+    questionRu: "Какую базовую государственную пенсию он получает?",
     options: [
-      { nl: "De AOW-uitkering.", ru: "Государственную пенсию AOW." },
-      { nl: "De bijstandsuitkering.", ru: "Социальное пособие bijstand." },
+      { nl: "De AOW-uitkering.", ru: "Пенсию AOW." },
+      { nl: "De bijstandsuitkering.", ru: "Пособие bijstand." },
       { nl: "De zorgtoeslag.", ru: "Субсидию zorgtoeslag." }
     ],
     correct: 0,
@@ -347,8 +347,8 @@ window.KNM_QUESTIONS_1_4 = [
     questionRu: "Что действует согласно нидерландскому закону и ценностям?",
     options: [
       { nl: "Ouders mogen beslissen over het huwelijk van hun kinderen tot 21 jaar.", ru: "Родители могут решать вопрос брака детей до 21 года." },
-      { nl: "De dochter kiest helemaal zelf of en met wie zij trouwt; huwelijksdwang is strafbaar.", ru: "Дочь сама решает, выходить ли замуж и за кого; принудительный брак — преступление." },
-      { nl: "De familie moet dit oplossen volgens de eigen traditie zonder de overheid.", ru: "Семья должна решить это по своим традициям без участия государства." }
+      { nl: "De dochter kiest zelf of en met wie zij trouwt.", ru: "Дочь сама решает, выходить ли замуж и за кого." },
+      { nl: "De familie mag het huwelijk regelen volgens de eigen traditie.", ru: "Семья вправе устроить брак по собственным традициям." }
     ],
     correct: 1,
     explainNl: "Iedereen vanaf 18 jaar bepaalt zelf of en met wie hij of zij trouwt. Huwelijksdwang en achterlating zijn strafbaar in Nederland.",
@@ -362,9 +362,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Hoe is deze opmerking in Nederland meestal bedoeld?",
     questionRu: "Как обычно следует понимать такое замечание в Нидерландах?",
     options: [
-      { nl: "De collega mag Anna persoonlijk niet en wil dat zij ontslag neemt.", ru: "Коллега лично не любит Анну и хочет, чтобы она уволилась." },
-      { nl: "Het is Nederlandse directheid: eerlijke feedback over het werk zelf.", ru: "Это нидерландская прямолинейность: честный отзыв именно о работе." },
-      { nl: "Het betekent dat Anna niet meer mag meepraten tijdens vergaderingen.", ru: "Это значит, что Анне больше нельзя выступать на совещаниях." }
+      { nl: "De collega mag Anna persoonlijk niet en wil dat zij weggaat.", ru: "Коллега лично не любит Анну и хочет её ухода." },
+      { nl: "De collega geeft direct en eerlijk zijn mening over het werk.", ru: "Коллега прямо и честно высказывает мнение о работе." },
+      { nl: "Anna mag tijdens de rest van de vergadering niets meer zeggen.", ru: "Анне больше нельзя высказываться на этом совещании." }
     ],
     correct: 1,
     explainNl: "Nederlanders zijn vaak direct op het werk. Kritiek gaat meestal over het plan of het werk en is bedoeld om samen een betere oplossing te vinden.",
@@ -391,12 +391,12 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t2_05", theme: 2, visual: "normen_samen", isNew2025: false,
     contextNl: "Noura is uitgenodigd voor het verjaardagsfeestje van haar Nederlandse buurvrouw om 15.00 uur. De uitnodiging zegt niets over avondeten.",
     contextRu: "Нура приглашена на день рождения к голландской соседке в 15:00. В приглашении ничего не сказано про ужин.",
-    questionNl: "Wat gebeurt er meestal rond etenstijd (18.00 uur) bij een Nederlands verjaardagsbezoek?",
-    questionRu: "Что обычно происходит около времени ужина (18:00) на голландском дне рождения?",
+    questionNl: "Wat gebeurt er meestal rond etenstijd bij een Nederlands verjaardagsbezoek?",
+    questionRu: "Что обычно происходит ближе ко времени ужина на голландском дне рождения?",
     options: [
-      { nl: "Gasten vertrekken meestal vóór het eten, tenzij ze zijn uitgenodigd.", ru: "Гости обычно уходят до ужина, если их специально не пригласили остаться." },
-      { nl: "De gastvrouw kookt altijd een uitgebreid diner voor alle bezoekers.", ru: "Хозяйка всегда готовит большой ужин для всех пришедших гостей." },
-      { nl: "Elke gast neemt automatisch een warme maaltijd mee voor de hele groep.", ru: "Каждый гость автоматически приносит горячий ужин на всю компанию." }
+      { nl: "Gasten vertrekken vóór het eten, tenzij ze zijn uitgenodigd.", ru: "Гости уходят до ужина, если их не пригласили остаться." },
+      { nl: "De gastvrouw kookt een uitgebreid diner voor alle bezoekers.", ru: "Хозяйка готовит большой ужин для всех пришедших гостей." },
+      { nl: "Elke gast neemt een warme maaltijd mee voor de hele groep.", ru: "Каждый гость приносит горячее блюдо на всю компанию." }
     ],
     correct: 0,
     explainNl: "In Nederland blijven bezoekers alleen eten als dat vooraf is afgesproken of duidelijk wordt aangeboden. Voorafgaand krijg je koffie met taart en later een drankje met hapjes.",
@@ -410,9 +410,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Kan een vrouw in Nederland scheiden zonder toestemming van haar man?",
     questionRu: "Может ли женщина в Нидерландах развестись без согласия мужа?",
     options: [
-      { nl: "Nee, beide partners moeten altijd akkoord gaan met een scheiding.", ru: "Нет, оба супруга всегда должны согласиться на развод." },
-      { nl: "Ja, via een advocaat en de rechter kan één partner altijd een scheiding aanvragen.", ru: "Да, через адвоката и суд один из супругов всегда может оформить развод." },
-      { nl: "Alleen als een religieuze leider toestemming geeft.", ru: "Только с разрешения религиозного лидера." }
+      { nl: "Nee, beide partners moeten akkoord gaan met de scheiding.", ru: "Нет, оба супруга должны согласиться на развод." },
+      { nl: "Ja, één partner kan via een advocaat en de rechter scheiden.", ru: "Да, один из супругов может оформить развод через адвоката и суд." },
+      { nl: "Nee, een scheiding is pas mogelijk na vijf jaar huwelijk.", ru: "Нет, развод возможен только после пяти лет брака." }
     ],
     correct: 1,
     explainNl: "In Nederland kan zowel een man als een vrouw eenzijdig scheiden via de rechter, ook als de andere partner niet wil meewerken.",
@@ -426,9 +426,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wie feliciteert Hassan volgens Nederlands gebruik?",
     questionRu: "Кого принято поздравлять по нидерландскому обычаю?",
     options: [
-      { nl: "Alleen de jarige zelf en verder niemand anders in de kamer.", ru: "Только саму именинницу и больше никого в комнате." },
-      { nl: "De jarige, maar vaak ook haar partner en directe familie.", ru: "Именинницу, а также часто её партнёра и ближайших родных." },
-      { nl: "Niemand, want in Nederland feliciteer je volwassenen niet.", ru: "Никого, ведь в Нидерландах взрослых с днём рождения не поздравляют." }
+      { nl: "De jarige zelf en verder niemand anders.", ru: "Только саму именинницу и больше никого." },
+      { nl: "De jarige en ook haar partner en familie.", ru: "Именинницу, а также её партнёра и родных." },
+      { nl: "Niemand, want volwassenen feliciteer je niet.", ru: "Никого, взрослых с днём рождения не поздравляют." }
     ],
     correct: 1,
     explainNl: "In Nederland is het typisch om op een verjaardag niet alleen de jarige, maar ook de partner, ouders en soms de hele kring te feliciteren.",
@@ -442,9 +442,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat is de positie van Rashida volgens de Nederlandse rechtsstaat?",
     questionRu: "Каково положение Рашиды в нидерландском правовом государстве?",
     options: [
-      { nl: "Ze heeft vrijheid van godsdienst; bedreiging is strafbaar bij de politie.", ru: "У неё свобода веры; угрозы уголовно наказуемы, можно заявить в полицию." },
-      { nl: "Ze moet in haar eigen wijk rekening houden met de eisen van de buurman.", ru: "В своём районе она должна учитывать требования недовольного соседа." },
-      { nl: "De politie mag nooit ingrijpen bij ruzies over kleding of religie.", ru: "Полиция не имеет права вмешиваться в споры об одежде или религии." }
+      { nl: "Ze heeft vrijheid van godsdienst en kan aangifte doen van bedreiging.", ru: "У неё свобода веры, и она может заявить в полицию об угрозах." },
+      { nl: "Ze moet in haar wijk rekening houden met de eisen van de buurman.", ru: "В своём районе она должна учитывать требования соседа." },
+      { nl: "De politie behandelt geen meldingen over kleding of religie.", ru: "Полиция не принимает заявления, связанные с одеждой или религией." }
     ],
     correct: 0,
     explainNl: "Vrijheid van godsdienst betekent ook het recht om niet te geloven of van geloof of kledingstijl te veranderen. Niemand mag u onder druk zetten of bedreigen.",
@@ -455,8 +455,8 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t2_09", theme: 2, visual: "normen_samen", isNew2025: false,
     contextNl: "Op het werk van Viktor vieren ze Sinterklaas. Viktor vraagt zich af wat voor feest dit is.",
     contextRu: "На работе Виктора отмечают Синтерклаас. Виктор спрашивает, что это за праздник.",
-    questionNl: "Wanneer wordt pakjesavond (Sinterklaas) gevierd in Nederland?",
-    questionRu: "Когда в Нидерландах празднуют вечер подарков Синтерклааса (pakjesavond)?",
+    questionNl: "Wanneer wordt pakjesavond gevierd in Nederland?",
+    questionRu: "Когда в Нидерландах отмечают вечер подарков pakjesavond?",
     options: [
       { nl: "Op 5 december.", ru: "5 декабря." },
       { nl: "Op 25 december.", ru: "25 декабря." },
@@ -490,9 +490,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Hoe wordt de relatie tussen werknemer en leidinggevende in Nederland gezien?",
     questionRu: "Как в Нидерландах принято относиться к отношениям между сотрудником и руководителем?",
     options: [
-      { nl: "Leeftijd en geslacht spelen geen rol; de leidinggevende heeft gezag.", ru: "Возраст и пол не важны; руководитель обладает полными полномочиями." },
-      { nl: "Oudere mannen hoeven geen instructies van een jongere vrouw te volgen.", ru: "Мужчины старше не обязаны выполнять указания молодой женщины." },
-      { nl: "Je moet altijd heel formeel blijven en nooit eigen ideeën inbrengen.", ru: "Нужно всегда общаться строго формально и не предлагать свои идеи." }
+      { nl: "Leeftijd en geslacht spelen geen rol voor haar gezag.", ru: "Возраст и пол не влияют на её полномочия руководителя." },
+      { nl: "Oudere werknemers hoeven haar instructies niet op te volgen.", ru: "Более старшие сотрудники не обязаны выполнять её указания." },
+      { nl: "Werknemers moeten haar formeel aanspreken en geen mening geven.", ru: "Сотрудники должны общаться строго формально и не высказывать мнений." }
     ],
     correct: 0,
     explainNl: "In Nederland zijn mannen en vrouwen gelijk en is de werkcultuur weinig hiërarchisch: leeftijd of geslacht bepaalt niet wie de baas mag zijn.",
@@ -538,9 +538,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat is waar over huiselijk geweld in Nederland?",
     questionRu: "Что верно относительно домашнего насилия в Нидерландах?",
     options: [
-      { nl: "Het is altijd strafbaar; u kunt Veilig Thuis of 112 bellen.", ru: "Оно всегда наказуемо; можно позвонить в Veilig Thuis или 112." },
-      { nl: "De politie mag een huis niet binnen bij ruzie tussen partners.", ru: "Полиция не имеет права входить в дом при ссоре между супругами." },
-      { nl: "Huiselijk geweld is alleen strafbaar als het op straat gebeurt.", ru: "Насилие наказуемо, только если оно происходит в общественном месте." }
+      { nl: "Het is strafbaar en u kunt Veilig Thuis of 112 bellen.", ru: "Оно наказуемо, и можно позвонить в Veilig Thuis или 112." },
+      { nl: "De politie mag een huis niet binnen bij ruzie tussen partners.", ru: "Полиция не имеет права входить в дом при ссоре супругов." },
+      { nl: "Het is pas strafbaar als het op straat gebeurt.", ru: "Оно наказуемо, только если происходит на улице." }
     ],
     correct: 0,
     explainNl: "Geweld binnen het gezin is een misdrijf. Veilig Thuis (0800-2000) biedt gratis advies en hulp; bij acuut gevaar belt u altijd 112.",
@@ -570,9 +570,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat wordt verwacht in het openbaar vervoer?",
     questionRu: "Как принято вести себя в общественном транспорте?",
     options: [
-      { nl: "De stoel vrijmaken voor medereizigers en een koffer op schoot of in het bagagerek zetten.", ru: "Освободить место для пассажиров, а чемодан убрать на полку или к себе." },
-      { nl: "De tas laten staan, want wie het eerst komt mag twee stoelen gebruiken.", ru: "Оставить сумку — кто первый сел, может занять два места." },
-      { nl: "Alleen opstaan voor mensen met een eerste klas kaartje.", ru: "Уступать место только пассажирам первого класса." }
+      { nl: "Zij maakt de stoel vrij en zet haar tas op schoot.", ru: "Она освобождает сиденье и ставит сумку к себе на колени." },
+      { nl: "Zij laat de tas staan, want zij zat daar als eerste.", ru: "Она оставляет сумку, потому что заняла место первой." },
+      { nl: "Zij staat op voor reizigers met een eerste klas kaartje.", ru: "Она уступает место пассажирам с билетом первого класса." }
     ],
     correct: 0,
     explainNl: "Zitplaatsen zijn voor reizigers, niet voor tassen. Ook is het beleefd om op te staan voor ouderen, zwangere vrouwen of mensen die slecht ter been zijn.",
@@ -586,9 +586,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat riskeert Jamal volgens de Nederlandse verkeersregels?",
     questionRu: "Чем рискует Джамал по правилам дорожного движения Нидерландов?",
     options: [
-      { nl: "Niets, want op fietspaden brandt er meestal straatverlichting.", ru: "Ничем, ведь на велодорожках обычно горят уличные фонари." },
-      { nl: "Een boete van de politie én gevaar, want fietslicht is verplicht.", ru: "Штрафом от полиции и опасностью, так как велофары обязательны." },
-      { nl: "Alleen een mondelinge waarschuwing als hij een fietshelm draagt.", ru: "Только устным предупреждением, если на нём надет велошлем." }
+      { nl: "Niets, want op fietspaden brandt straatverlichting.", ru: "Ничего, потому что на велодорожках есть уличное освещение." },
+      { nl: "Een boete van de politie en gevaar in het verkeer.", ru: "Штраф от полиции и опасность на дороге." },
+      { nl: "Een schriftelijke waarschuwing van de gemeente.", ru: "Письменное предупреждение от муниципалитета." }
     ],
     correct: 1,
     explainNl: "In het donker en bij slecht zicht moet elke fiets goed werkende witte/gele verlichting voor en rode verlichting achter hebben. Ook vasthouden van een telefoon op de fiets is verboden.",
@@ -618,9 +618,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat is het uitgangspunt in Nederlandse openbare instellingen en scholen?",
     questionRu: "Каков основной принцип в нидерландских школах и госучреждениях?",
     options: [
-      { nl: "Mannen en vrouwen zijn gelijk; weigeren om met een vrouw te werken mag niet.", ru: "Мужчины и женщины равны; отказывать женщине в уважении или работе нельзя." },
-      { nl: "De school moet altijd een mannelijke docent regelen voor deze leerling.", ru: "Школа обязана всегда предоставить мужчину-учителя для такого ученика." },
-      { nl: "Alleen leerlingen ouder dan 18 jaar hoeven vrouwelijke docenten te respecteren.", ru: "Только ученики старше 18 лет обязаны уважать женщин-учителей." }
+      { nl: "Hij moet ook naar een vrouwelijke docent luisteren en met haar werken.", ru: "Он обязан слушаться женщину-учителя и работать с ней наравне с мужчиной." },
+      { nl: "De school moet voor deze leerling een mannelijke docent regelen.", ru: "Школа должна назначить этому ученику преподавателя-мужчину." },
+      { nl: "De leerling mag zelf kiezen of hij les krijgt van een man of vrouw.", ru: "Ученик вправе сам выбирать пол своего преподавателя." }
     ],
     correct: 0,
     explainNl: "Gelijkwaardigheid tussen mannen en vrouwen is een kernwaarde van de Nederlandse samenleving en Grondwet. Iedereen moet vrouwelijke docenten, artsen en ambtenaren gelijk respecteren.",
@@ -652,9 +652,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wie is verantwoordelijk voor de reparatie van de cv-ketel?",
     questionRu: "Кто отвечает за ремонт котла отопления (cv-ketel)?",
     options: [
-      { nl: "Dina zelf, want zij gebruikt de verwarming.", ru: "Сама Дина, так как она пользуется отоплением." },
-      { nl: "De verhuurder (woningcorporatie), want dit is groot onderhoud.", ru: "Арендодатель (жилищная корпорация), так как это крупный ремонт." },
-      { nl: "De gemeente betaalt alle kapotte apparaten in huurhuizen.", ru: "Муниципалитет оплачивает все поломки в съёмном жилье." }
+      { nl: "Dina zelf als huurder van de woning.", ru: "Сама Дина как арендатор квартиры." },
+      { nl: "De verhuurder van de woning.", ru: "Арендодатель квартиры." },
+      { nl: "De gemeente van haar woonplaats.", ru: "Муниципалитет по месту её жительства." }
     ],
     correct: 1,
     explainNl: "Groot onderhoud (zoals dak, buitenkozijnen en cv-ketel) is voor de verhuurder. Klein dagelijks onderhoud (lampen, kraanleertje, binnen schilderen) is voor de huurder.",
@@ -681,11 +681,11 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t3_03", theme: 3, visual: "wonen_huis", isNew2025: false,
     contextNl: "Amina heeft een laag inkomen en huurt een zelfstandige sociale huurwoning. De huur is hoog vergeleken met haar inkomen.",
     contextRu: "У Амины низкий доход, и она снимает отдельную социальную квартиру. Аренда высока по отношению к её доходу.",
-    questionNl: "Waar kan Amina financiële steun (huurtoeslag) aanvragen?",
-    questionRu: "Где Амина может оформить жилищную субсидию (huurtoeslag)?",
+    questionNl: "Waar kan Amina huurtoeslag aanvragen?",
+    questionRu: "Где Амина может оформить субсидию на аренду huurtoeslag?",
     options: [
-      { nl: "Bij de Belastingdienst.", ru: "В налоговой службе (Belastingdienst)." },
-      { nl: "Bij zijn of haar bank.", ru: "В своём банке." },
+      { nl: "Bij de Belastingdienst.", ru: "В налоговой службе Belastingdienst." },
+      { nl: "Bij haar eigen bank.", ru: "В своём банке." },
       { nl: "Bij de woningcorporatie.", ru: "В жилищной корпорации." }
     ],
     correct: 0,
@@ -716,9 +716,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Welke verzekering vergoedt meestal deze schade aan anderen?",
     questionRu: "Какая страховка обычно покрывает такой ущерб, причинённый другим людям?",
     options: [
-      { nl: "De basiszorgverzekering van haar eigen dochter.", ru: "Базовая медицинская страховка её дочери." },
-      { nl: "De aansprakelijkheidsverzekering (AVP / WA).", ru: "Страховка гражданской ответственности (AVP / WA)." },
-      { nl: "De opstalverzekering voor het dak van de woning.", ru: "Страховка конструкции здания (opstalverzekering)." }
+      { nl: "De basiszorgverzekering van haar dochter.", ru: "Базовая медстраховка её дочери." },
+      { nl: "De aansprakelijkheidsverzekering voor particulieren.", ru: "Страховка гражданской ответственности." },
+      { nl: "De opstalverzekering voor het dak.", ru: "Страховка конструкции здания." }
     ],
     correct: 1,
     explainNl: "Een aansprakelijkheidsverzekering (AVP/WA) vergoedt schade die u, uw kinderen of huisdieren per ongeluk bij iemand anders veroorzaken. Niet verplicht, maar wel sterk aangeraden.",
@@ -729,12 +729,12 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t3_06", theme: 3, visual: "wonen_huis", isNew2025: false,
     contextNl: "Er breekt brand uit in de keuken van Tarek. Al zijn meubels, kleding en televisie gaan verloren in zijn huurappartement.",
     contextRu: "На кухне Тарека случается пожар. Вся его мебель, одежда и телевизор в съёмной квартире сгорели.",
-    questionNl: "Welke verzekering vergoedt de spullen in huis (meubels, kleding, apparaten)?",
-    questionRu: "Какая страховка возмещает ущерб личным вещам внутри квартиры?",
+    questionNl: "Welke verzekering vergoedt schade aan uw spullen in huis?",
+    questionRu: "Какая страховка покрывает ущерб вашим вещам внутри квартиры?",
     options: [
-      { nl: "De inboedelverzekering.", ru: "Страховка домашнего имущества (inboedelverzekering)." },
-      { nl: "De opstalverzekering.", ru: "Страховка конструкции здания (opstalverzekering)." },
-      { nl: "De reisverzekering.", ru: "Туристическая страховка." }
+      { nl: "De inboedelverzekering.", ru: "Страховка домашнего имущества inboedelverzekering." },
+      { nl: "De opstalverzekering.", ru: "Страховка здания opstalverzekering." },
+      { nl: "De reisverzekering.", ru: "Туристическая страховка reisverzekering." }
     ],
     correct: 0,
     explainNl: "De inboedelverzekering verzekert alle losse spullen in uw huis (meubels, kleding, elektronica). De opstalverzekering is voor het gebouw zelf (voor woningeigenaren/verhuurders).",
@@ -748,9 +748,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wanneer moet Sonia haar nieuwe adres uiterlijk doorgeven aan de nieuwe gemeente?",
     questionRu: "В какой срок Соня обязана сообщить новый адрес в новый муниципалитет?",
     options: [
-      { nl: "Binnen één jaar na de officiële verhuisdatum.", ru: "В течение одного года после официальной даты переезда." },
+      { nl: "Binnen één jaar na de verhuisdatum.", ru: "В течение одного года после переезда." },
       { nl: "Vanaf 4 weken vóór tot 5 dagen ná de verhuizing.", ru: "За 4 недели до и не позднее 5 дней после переезда." },
-      { nl: "Alleen als zij een eigen koopwoning heeft gekocht.", ru: "Только если она купила собственное жильё." }
+      { nl: "Binnen één maand na het tekenen van het huurcontract.", ru: "В течение одного месяца после подписания договора аренды." }
     ],
     correct: 1,
     explainNl: "Een verhuizing moet u tussen 4 weken vóór en maximaal 5 dagen ná de verhuisdatum melden bij uw nieuwe gemeente (vaak online met DigiD).",
@@ -764,9 +764,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Welke onafhankelijke instantie kan de huurprijs toetsen en een uitspraak doen?",
     questionRu: "Какая независимая организация проверяет законность арендной платы и выносит решение?",
     options: [
-      { nl: "De Huurcommissie.", ru: "Комиссия по аренде (Huurcommissie)." },
-      { nl: "De Kamer van Koophandel.", ru: "Торговая палата (KvK)." },
-      { nl: "De GGD.", ru: "Муниципальная служба здравоохранения GGD." }
+      { nl: "De Huurcommissie.", ru: "Комиссия по аренде Huurcommissie." },
+      { nl: "De Kamer van Koophandel.", ru: "Торговая палата KvK." },
+      { nl: "De GGD.", ru: "Служба здравоохранения GGD." }
     ],
     correct: 0,
     explainNl: "De Huurcommissie is een onafhankelijke organisatie die geschillen tussen huurders en verhuurders over huurprijs, servicekosten en onderhoud beoordeelt.",
@@ -828,9 +828,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat zegt de Nederlandse wet over rookmelders in woningen?",
     questionRu: "Что говорит закон Нидерландов о датчиках дыма (rookmelders)?",
     options: [
-      { nl: "Op elke woonverdieping is een werkende rookmelder wettelijk verplicht.", ru: "На каждом жилом этаже по закону обязан быть исправный датчик дыма." },
-      { nl: "Rookmelders zijn alleen verplicht in scholen en ziekenhuizen.", ru: "Датчики дыма обязательны только в школах и больницах." },
-      { nl: "Alleen koopwoningen hoeven een rookmelder te hebben.", ru: "Датчики обязательны только в собственном жилье." }
+      { nl: "Op elke woonverdieping is een werkende rookmelder verplicht.", ru: "На каждом жилом этаже обязателен рабочий датчик дыма." },
+      { nl: "Rookmelders zijn verplicht in scholen en grote kantoren.", ru: "Датчики дыма обязательны в школах и крупных офисах." },
+      { nl: "Alleen eigenaren van een koopwoning moeten een rookmelder ophangen.", ru: "Датчики дыма обязательны только в собственных домах." }
     ],
     correct: 0,
     explainNl: "Sinds 1 juli 2022 is een rookmelder verplicht op elke verdieping met een woonruimte in álle woningen in Nederland. De verhuurder moet deze plaatsen.",
@@ -844,8 +844,8 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Is onderverhuren zonder toestemming toegestaan?",
     questionRu: "Разрешена ли субаренда без согласия арендодателя?",
     options: [
-      { nl: "Ja, zolang de huur elke maand maar op tijd betaald wordt.", ru: "Да, если аренда каждый месяц оплачивается вовремя." },
-      { nl: "Nee, illegale onderhuur is verboden; ze kan de woning verliezen.", ru: "Нет, незаконная субаренда запрещена; она может потерять квартиру." },
+      { nl: "Ja, zolang de huur elke maand op tijd wordt betaald.", ru: "Да, пока аренда каждый месяц оплачивается вовремя." },
+      { nl: "Nee, zonder toestemming mag het niet en kan ze het huis verliezen.", ru: "Нет, без разрешения это запрещено, и она может потерять жильё." },
       { nl: "Ja, zolang de onderhuur korter duurt dan zes maanden.", ru: "Да, если срок субаренды короче шести месяцев." }
     ],
     correct: 1,
@@ -892,9 +892,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat zijn deze gemeentelijke belastingen?",
     questionRu: "Что это за муниципальные налоги?",
     options: [
-      { nl: "Belastingen voor afval en riolering; kwijtschelding is soms mogelijk.", ru: "Налоги за вывоз мусора и канализацию; иногда возможно освобождение." },
-      { nl: "Een boete omdat het gezin te veel drinkwater heeft verbruikt.", ru: "Штраф за то, что семья израсходовала слишком много воды." },
-      { nl: "Vrijwillige donaties voor sportclubs en feesten in de gemeente.", ru: "Добровольные взносы на спортклубы и праздники в муниципалитете." }
+      { nl: "Belastingen voor afval en riolering van de gemeente.", ru: "Муниципальные налоги за вывоз мусора и канализацию." },
+      { nl: "Een boete omdat het gezin te veel drinkwater verbruikte.", ru: "Штраф за слишком большой расход питьевой воды." },
+      { nl: "Vrijwillige bijdragen voor sportclubs in de gemeente.", ru: "Добровольные взносы на спортклубы в муниципалитете." }
     ],
     correct: 0,
     explainNl: "Alle huishoudens betalen gemeentelijke belastingen (afval, riool) en waterschapsbelasting. Mensen op bijstandsniveau kunnen bij de gemeente kwijtschelding aanvragen.",
@@ -908,9 +908,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Waar moet Anas opletten bij het afsluiten van gas, elektriciteit en water?",
     questionRu: "Что нужно знать Анасу при подключении газа, электричества и воды?",
     options: [
-      { nl: "Energieleverancier kiest hij zelf; het waterbedrijf ligt vast.", ru: "Поставщика энергии он выбирает сам; поставщик воды фиксирован." },
-      { nl: "De gemeente levert gratis elektriciteit aan alle nieuwe huurders.", ru: "Муниципалитет бесплатно поставляет электричество всем арендаторам." },
-      { nl: "Alleen eigenaren van een koopwoning betalen zelf voor water en gas.", ru: "Только владельцы своего жилья платят за воду и газ самостоятельно." }
+      { nl: "Hij kiest zelf een energieleverancier, maar niet het waterbedrijf.", ru: "Поставщика энергии он выбирает сам, а поставщика воды — нет." },
+      { nl: "De gemeente regelt gratis elektriciteit voor nieuwe huurders.", ru: "Муниципалитет бесплатно подключает электричество новым жильцам." },
+      { nl: "De verhuurder betaalt de rekeningen voor gas, stroom en water.", ru: "Арендодатель всегда оплачивает счета за газ, свет и воду." }
     ],
     correct: 0,
     explainNl: "Op de vrije energiemarkt kiest u zelf een leverancier voor gas en elektriciteit (en noteert u de meterstanden bij intrek). Drinkwater komt altijd van het regionale waterbedrijf.",
@@ -974,9 +974,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat moet Farah eerst doen?",
     questionRu: "Что Фара должна сделать сначала?",
     options: [
-      { nl: "Zelf direct een afspraak maken bij de specialist in het ziekenhuis.", ru: "Самой напрямую записаться к специалисту в больницу." },
+      { nl: "Direct een afspraak maken bij de specialist in het ziekenhuis.", ru: "Напрямую записаться к специалисту в больницу." },
       { nl: "Eerst naar de huisarts gaan voor onderzoek of een verwijsbrief.", ru: "Сначала пойти к семейному врачу за осмотром или направлением." },
-      { nl: "Direct naar de spoedeisende hulp (SEH) van het ziekenhuis rijden.", ru: "Сразу поехать в отделение скорой помощи (SEH) больницы." }
+      { nl: "Direct naar de spoedeisende hulp van het ziekenhuis rijden.", ru: "Сразу поехать в отделение скорой помощи больницы." }
     ],
     correct: 1,
     explainNl: "In Nederland is de huisarts de poortwachter van de zorg. Voor niet-spoedeisende zorg in het ziekenhuis heeft u altijd eerst een verwijsbrief van de huisarts nodig.",
@@ -990,9 +990,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wie moet Samir bellen?",
     questionRu: "Куда Самир должен позвонить?",
     options: [
-      { nl: "De huisartsenpost (HAP) in zijn regio.", ru: "В дежурный пункт семейных врачей (huisartsenpost / HAP)." },
-      { nl: "Het consultatiebureau.", ru: "В детскую консультацию (consultatiebureau)." },
-      { nl: "De apotheek van zijn woonplaats.", ru: "В местную аптеку." }
+      { nl: "De huisartsenpost in zijn regio.", ru: "Дежурный пункт врачей huisartsenpost." },
+      { nl: "Het consultatiebureau in zijn wijk.", ru: "Детскую консультацию consultatiebureau." },
+      { nl: "De apotheek van zijn woonplaats.", ru: "Аптеку по месту жительства." }
     ],
     correct: 0,
     explainNl: "Voor dringende medische hulp 's avonds, 's nachts of in het weekend die niet kan wachten tot de eigen huisarts open is, belt u eerst de huisartsenpost (HAP).",
@@ -1006,9 +1006,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Welk telefoonnummer moet Nadia direct bellen?",
     questionRu: "По какому номеру Надя должна немедленно позвонить?",
     options: [
-      { nl: "0900-8844 (geen spoed, wel politie).", ru: "0900-8844 (не экстренная полиция)." },
-      { nl: "112 (het landelijke alarmnummer).", ru: "112 (экстренный номер спасения)." },
-      { nl: "Het nummer van haar zorgverzekeraar.", ru: "Номер своей страховой компании." }
+      { nl: "0900-8844.", ru: "0900-8844." },
+      { nl: "112.", ru: "112." },
+      { nl: "Het nummer van de huisartsenpost.", ru: "Номер дежурного пункта врачей." }
     ],
     correct: 1,
     explainNl: "Bij een mogelijk levensbedreigende situatie (zoals hartklachten, bewusteloosheid, ernstig ongeluk of brand) belt u altijd direct 112.",
@@ -1022,9 +1022,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Betaalt Marek eigen risico voor een consult bij de huisarts?",
     questionRu: "Платит ли Марек eigen risico за приём у семейного врача?",
     options: [
-      { nl: "Ja, elk bezoek kost € 50 van het verplichte eigen risico.", ru: "Да, каждый визит списывает €50 из обязательного eigen risico." },
-      { nl: "Nee, de huisarts valt altijd buiten het eigen risico.", ru: "Нет, визит к семейному врачу не входит в eigen risico." },
-      { nl: "Alleen het eerste consult per kalenderjaar is gratis.", ru: "Бесплатен только самый первый приём в календарном году." }
+      { nl: "Ja, elk bezoek kost € 50 van het eigen risico.", ru: "Да, каждый визит списывает €50 из eigen risico." },
+      { nl: "Nee, een bezoek aan de huisarts valt buiten het eigen risico.", ru: "Нет, визит к семейному врачу не входит в eigen risico." },
+      { nl: "Ja, vanaf het tweede consult per kalenderjaar.", ru: "Да, начиная со второго визита в календарном году." }
     ],
     correct: 1,
     explainNl: "Huisartsenzorg, verloskundige zorg en zorg voor kinderen onder 18 jaar vallen NIET onder het eigen risico. Bloedonderzoek, medicijnen en ziekenhuisbezoek wél.",
@@ -1038,9 +1038,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wie betaalt deze tandartsrekening?",
     questionRu: "Кто оплачивает этот счёт у стоматолога?",
     options: [
-      { nl: "De basisverzekering betaalt alle tandartskosten voor volwassenen.", ru: "Базовая страховка покрывает всех стоматологов для взрослых." },
-      { nl: "Selma betaalt zelf; tandarts 18+ zit niet in de basisverzekering.", ru: "Сельма платит сама: стоматолог 18+ не входит в базовую страховку." },
-      { nl: "De gemeente betaalt de rekening via de bijzondere bijstand.", ru: "Счёт автоматически оплачивает муниципалитет." }
+      { nl: "De basisverzekering betaalt tandartskosten voor volwassenen.", ru: "Базовая страховка оплачивает стоматолога для взрослых." },
+      { nl: "Selma betaalt zelf omdat tandarts niet in de basisverzekering zit.", ru: "Сельма платит сама, так как стоматолог не входит в базовую страховку." },
+      { nl: "De gemeente betaalt de rekening voor alle inwoners.", ru: "Счёт оплачивает муниципалитет за всех жителей." }
     ],
     correct: 1,
     explainNl: "Voor kinderen tot 18 jaar wordt de tandarts wél vergoed uit de basisverzekering. Volwassenen (18+) moeten zelf betalen of een aanvullende tandartsverzekering afsluiten.",
@@ -1070,7 +1070,7 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wie begeleidt in Nederland normaal gesproken een gezonde zwangerschap?",
     questionRu: "Кто в Нидерландах обычно ведёт здоровую беременность?",
     options: [
-      { nl: "De verloskundige.", ru: "Акушерка (verloskundige)." },
+      { nl: "De verloskundige.", ru: "Акушерка verloskundige." },
       { nl: "Een chirurg in het ziekenhuis.", ru: "Хирург в больнице." },
       { nl: "De apotheker in de wijk.", ru: "Аптекарь в районе." }
     ],
@@ -1086,9 +1086,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Welke instelling begeleidt baby's en peuters van 0 tot 4 jaar?",
     questionRu: "Какое учреждение наблюдает малышей от 0 до 4 лет?",
     options: [
-      { nl: "Het consultatiebureau.", ru: "Детская консультация (consultatiebureau)." },
+      { nl: "Het consultatiebureau.", ru: "Детская консультация consultatiebureau." },
       { nl: "Het UWV Werkbedrijf.", ru: "Ведомство по труду UWV." },
-      { nl: "De openbare basisschool.", ru: "Начальная школа (basisschool)." }
+      { nl: "De openbare basisschool.", ru: "Начальная школа basisschool." }
     ],
     correct: 0,
     explainNl: "Het consultatiebureau controleert gratis de groei en ontwikkeling van kinderen van 0 tot 4 jaar en geeft de gratis (vrijwillige) vaccinaties uit het Rijksvaccinatieprogramma.",
@@ -1102,9 +1102,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Waar halen zij deze middelen?",
     questionRu: "Где они покупают эти лекарства?",
     options: [
-      { nl: "Paracetamol bij de drogist; antibiotica alleen bij de apotheek.", ru: "Парацетамол в drogist; антибиотики только в apotheek." },
+      { nl: "Paracetamol bij de drogist en antibiotica bij de apotheek.", ru: "Парацетамол в drogist, а антибиотики в apotheek." },
       { nl: "Antibiotica zonder recept bij de drogist of de supermarkt.", ru: "Антибиотики без рецепта в drogist или супермаркете." },
-      { nl: "Paracetamol alleen op recept in de apotheek van het ziekenhuis.", ru: "Парацетамол только по рецепту в больничной аптеке." }
+      { nl: "Paracetamol op recept in de apotheek van het ziekenhuis.", ru: "Парацетамол по рецепту в больничной аптеке." }
     ],
     correct: 0,
     explainNl: "Vrij verkrijgbare middelen (zoals paracetamol, pleisters, vitamines) koopt u bij de drogist. Receptplichtige medicijnen (zoals antibiotica) krijgt u alleen bij de apotheek.",
@@ -1134,9 +1134,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Waar kan Hanna in Nederland het beste als eerste hulp zoeken?",
     questionRu: "Куда Ханне лучше всего обратиться за помощью в первую очередь?",
     options: [
-      { nl: "Bij haar huisarts (of de praktijkondersteuner GGZ bij de huisarts).", ru: "К семейному врачу (или к психологу при его практике — POH-GGZ)." },
-      { nl: "Psychische klachten worden in Nederland niet behandeld.", ru: "Психологические проблемы в Нидерландах не лечат." },
-      { nl: "Direct bij de rechtbank.", ru: "Напрямую в суд." }
+      { nl: "Bij haar huisarts.", ru: "У своего семейного врача." },
+      { nl: "Bij de gemeente.", ru: "В муниципалитете." },
+      { nl: "Direct bij het ziekenhuis.", ru: "Напрямую в больнице." }
     ],
     correct: 0,
     explainNl: "Ook bij psychische problemen (stress, depressie, trauma) gaat u eerst naar de huisarts. Vaak werkt daar een POH-GGZ en zo nodig krijgt u een verwijzing naar een psycholoog (GGZ).",
@@ -1147,12 +1147,12 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t4_12", theme: 4, visual: "zorg_huisarts", isNew2025: false,
     contextNl: "De 82-jarige oma van Noor woont zelfstandig thuis, maar kan zelf haar huis niet meer schoonmaken en heeft een traplift nodig.",
     contextRu: "82-летняя бабушка Нур живёт одна дома, но уже не может сама убираться и нуждается в подъёмнике на лестнице.",
-    questionNl: "Waar kan de familie ondersteuning aanvragen (via de Wmo)?",
-    questionRu: "Куда семья может обратиться за поддержкой по закону Wmo?",
+    questionNl: "Waar kan de familie hulp bij het huishouden aanvragen?",
+    questionRu: "Куда семья может обратиться за поддержкой по хозяйству?",
     options: [
-      { nl: "Bij de gemeente (het Wmo-loket).", ru: "В муниципалитет (отдел Wmo)." },
-      { nl: "Bij de woningbouw in een andere provincie.", ru: "В жилищную службу другой провинции." },
-      { nl: "Bij DUO.", ru: "В DUO." }
+      { nl: "Bij de gemeente.", ru: "В муниципалитет." },
+      { nl: "Bij het UWV.", ru: "В ведомство UWV." },
+      { nl: "Bij DUO.", ru: "В службу DUO." }
     ],
     correct: 0,
     explainNl: "Via de Wet maatschappelijke ondersteuning (Wmo) helpt de gemeente ouderen en mensen met een beperking met huishoudelijke hulp, aanpassingen in huis of vervoer.",
@@ -1195,11 +1195,11 @@ window.KNM_QUESTIONS_1_4 = [
     id: "t4_15", theme: 4, visual: "zorg_huisarts", isNew2025: false,
     contextNl: "Laila heeft net een baby gekregen in het ziekenhuis en mag dezelfde dag al naar huis.",
     contextRu: "Лайла только что родила ребёнка в больнице, и её выписывают домой в тот же день.",
-    questionNl: "Welke hulp komt de eerste dagen (meestal 8 dagen) bij haar thuis helpen met de baby en controles?",
-    questionRu: "Какая помощь приходит к ней домой в первые ~8 дней после родов?",
+    questionNl: "Welke hulp komt de eerste dagen na de bevalling thuis helpen met de baby?",
+    questionRu: "Какая служба приходит домой в первые дни после родов помогать с малышом?",
     options: [
-      { nl: "De kraamzorg.", ru: "Послеродовой уход (kraamzorg)." },
-      { nl: "De huisartsenpost.", ru: "Дежурный пункт (HAP)." },
+      { nl: "De kraamzorg.", ru: "Послеродовой уход kraamzorg." },
+      { nl: "De huisartsenpost.", ru: "Дежурный пункт HAP." },
       { nl: "De schoolarts.", ru: "Школьный врач." }
     ],
     correct: 0,
@@ -1214,9 +1214,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat zijn de gevolgen als je in Nederland woont maar geen basisverzekering afsluit?",
     questionRu: "Каковы последствия, если жить в Нидерландах без базовой медстраховки?",
     options: [
-      { nl: "Geen gevolgen zolang je zelf gezond blijft en geen arts bezoekt.", ru: "Никаких последствий, пока ты здоров и не ходишь к врачу." },
-      { nl: "De verzekering is verplicht; het CAK geeft een boete en verzekert je.", ru: "Страховка обязательна; CAK выпишет штраф и застрахует принудительно." },
-      { nl: "Je hoeft pas een basisverzekering af te sluiten vanaf je 30e jaar.", ru: "Базовую страховку нужно оформлять только начиная с 30 лет." }
+      { nl: "Er zijn geen gevolgen zolang je gezond blijft.", ru: "Последствий нет, пока человек остаётся здоровым." },
+      { nl: "Je krijgt een boete van het CAK en wordt verplicht verzekerd.", ru: "CAK выписывает штраф и оформляет страховку принудительно." },
+      { nl: "Je hoeft pas vanaf je 30e een basisverzekering te nemen.", ru: "Оформлять базовую страховку нужно только с 30 лет." }
     ],
     correct: 1,
     explainNl: "Iedereen van 18 jaar en ouder die in Nederland woont of werkt moet binnen 4 maanden een basisverzekering afsluiten. Onverzekerd blijven leidt tot boetes via het CAK.",
@@ -1246,9 +1246,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Wat is de juiste volgorde om een klacht in de zorg op te lossen?",
     questionRu: "Каков правильный порядок решения жалобы на врача или больницу?",
     options: [
-      { nl: "Eerst praten met de arts; daarna eventueel de klachtenfunctionaris.", ru: "Сначала поговорить с врачом; затем — к менеджеру по жалобам." },
-      { nl: "Direct alarmnummer 112 bellen om de politie te waarschuwen.", ru: "Сразу позвонить на номер 112, чтобы вызвать полицию." },
-      { nl: "Direct uw inschrijving bij de gemeente en verzekeraar opzeggen.", ru: "Сразу аннулировать регистрацию в муниципалитете и страховой." }
+      { nl: "Eerst praten met de arts en daarna met de klachtenfunctionaris.", ru: "Сначала поговорить с врачом, затем обратиться к менеджеру по жалобам." },
+      { nl: "Direct 112 bellen om de politie te waarschuwen.", ru: "Сразу позвонить 112, чтобы вызвать полицию." },
+      { nl: "Direct uw inschrijving bij de gemeente opzeggen.", ru: "Сразу аннулировать регистрацию в муниципалитете." }
     ],
     correct: 0,
     explainNl: "Elke zorginstelling heeft verplicht een onafhankelijke klachtenfunctionaris. Praat eerst met de zorgverlener, en schakel daarna zo nodig de klachtenfunctionaris in.",
@@ -1262,9 +1262,9 @@ window.KNM_QUESTIONS_1_4 = [
     questionNl: "Hoe log je veilig in op het patiëntenportaal van een Nederlands ziekenhuis?",
     questionRu: "Как безопасно войти в личный кабинет пациента в нидерландской больнице?",
     options: [
-      { nl: "Met uw persoonlijke DigiD (app of sms-controle).", ru: "С помощью личного DigiD (приложение или SMS-код)." },
-      { nl: "Met de inloggegevens van een vertrouwd familielid.", ru: "С помощью логина и пароля близкого родственника." },
-      { nl: "Door uw BSN en geboortedatum te sturen via e-mail.", ru: "Отправив свой BSN и дату рождения по электронной почте." }
+      { nl: "Met uw persoonlijke DigiD.", ru: "С помощью личного DigiD." },
+      { nl: "Met het wachtwoord van een familielid.", ru: "С помощью пароля родственника." },
+      { nl: "Door uw BSN per e-mail te sturen.", ru: "Отправив свой BSN по электронной почте." }
     ],
     correct: 0,
     explainNl: "Ziekenhuizen en veel huisartsen gebruiken beveiligde patiëntenportalen waar u veilig inlogt met uw eigen DigiD. Deel uw DigiD nooit met anderen.",
@@ -1279,8 +1279,8 @@ window.KNM_QUESTIONS_1_4 = [
     questionRu: "Обязательно ли участвовать в государственном скрининге (bevolkingsonderzoek)?",
     options: [
       { nl: "Ja, wie niet meedoet krijgt een boete van de GGD.", ru: "Да, за отказ от участия GGD выписывает штраф." },
-      { nl: "Nee, meedoen is vrijwillig en gratis voor deelnemers.", ru: "Нет, участие добровольное и полностью бесплатное." },
-      { nl: "Alleen mensen met een aanvullende verzekering mogen meedoen.", ru: "Участвовать могут только владельцы допстраховки." }
+      { nl: "Nee, meedoen is vrijwillig en gratis.", ru: "Нет, участие добровольное и бесплатное." },
+      { nl: "Ja, maar je moet eerst een aanvullende verzekering hebben.", ru: "Да, но сначала нужна дополнительная медстраховка." }
     ],
     correct: 1,
     explainNl: "De Nederlandse overheid organiseert gratis, vrijwillige bevolkingsonderzoeken naar borstkanker, baarmoederhalskanker en darmkanker om ziektes vroegtijdig te ontdekken.",
