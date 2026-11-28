@@ -482,7 +482,7 @@
               <button class="btn btn-orange" data-action="start-exam" data-variant="1">▶ Начать Пробный Экзамен №1 (45 мин)</button>
               <button class="btn btn-white" data-action="start-exam" data-variant="smart">⚡ Умный микс (слабые места)</button>
               ${userState.mistakes.length > 0
-                ? `<button class="btn btn-outline" style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.4);" data-action="start-mistakes">🔁 Мои ошибки (${userState.mistakes.length})</button>`
+                ? `<button class="btn btn-outline" data-action="start-mistakes">🔁 Мои ошибки (${userState.mistakes.length})</button>`
                 : ""}
             </div>
           </div>
@@ -935,8 +935,8 @@
     return `
       ${renderHeader()}
       <main class="container">
-        <div class="card" style="border-left:5px solid var(--duo-orange); background:var(--duo-orange-bg); margin-bottom:1.25rem;">
-          <div style="font-weight:800; color:#8f4300; font-size:1.05rem;">★ Главное об обновлении экзамена KNM с 1 июля 2025 (актуально в 2026)</div>
+        <div class="card" style="background:var(--sapphire-mist); border-color:var(--accent-border); margin-bottom:1.25rem;">
+          <div style="font-weight:700; color:var(--accent); font-size:1.05rem;">★ Главное об обновлении экзамена KNM с 1 июля 2025 (актуально в 2026)</div>
           <ul class="cheat-list" style="margin-top:0.45rem;">
             <li><b>45 вопросов за 45 минут</b> на компьютере в экзаменационном центре DUO (программа Facet), 3 варианта ответа (A, B, C), проходной порог ~<b>60% (27/45)</b>.</li>
             <li><b>Больше фактов, меньше «вежливости»:</b> проверяют знание законов, прав и обязанностей и того, какое учреждение за что отвечает.</li>
