@@ -394,6 +394,9 @@
             <button class="lang-pill" data-action="open-sync" title="Перенести прогресс на другой компьютер">
               ⇄ Перенос
             </button>
+            <a class="lang-pill" href="https://vnetras.github.io/schrijven-a2-trainer/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;" title="Перейти к тренажёру Schrijven A2">
+              ✍ Schrijven A2 →
+            </a>
           </div>
         </div>
       </header>
